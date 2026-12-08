@@ -79,6 +79,7 @@ export interface DataActions {
   finishWorkout: () => WorkoutLog | null;
   cancelWorkout: () => void;
   applyChange: (c: PlanChange) => string;
+  toggleHabit: (id: string) => void;
   addMeal: (m: Omit<MealLog, 'id'>) => void;
   removeMeal: (id: string) => void;
   setWater: (date: string, n: number) => void;
@@ -218,6 +219,13 @@ export const useData = create<DataState & DataActions>()(
         }
         return 'That change is not supported.';
       },
+      toggleHabit: (id) =>
+        set((s) => {
+          if (!s.plan) return {};
+          const on = s.plan.habitIds.includes(id);
+          const habitIds = on ? s.plan.habitIds.filter((h) => h !== id) : [...s.plan.habitIds, id].slice(0, 6);
+          return { plan: { ...s.plan, habitIds }, dirty: mark(s, 'plan') };
+        }),
       addMeal: (m) => set((s) => ({ meals: [...s.meals, { ...m, id: uid() }], dirty: mark(s, 'meals') })),
       removeMeal: (id) => set((s) => ({ meals: s.meals.filter((m) => m.id !== id), dirty: mark(s, 'meals') })),
       setWater: (date, n) => set((s) => ({ water: { ...s.water, [date]: Math.max(0, Math.min(20, n)) }, dirty: mark(s, 'water') })),
