@@ -1,0 +1,102 @@
+[
+ {
+  "id": "first-step",
+  "name": "First Step",
+  "description": "Complete your first daily task.",
+  "condition": {
+   "type": "tasks_completed",
+   "value": 1
+  },
+  "icon": "footsteps"
+ },
+ {
+  "id": "first-workout",
+  "name": "Into Training",
+  "description": "Log your first workout.",
+  "condition": {
+   "type": "workouts",
+   "value": 1
+  },
+  "icon": "barbell"
+ },
+ {
+  "id": "consistency-3",
+  "name": "Consistency",
+  "description": "Reach a 3-day streak.",
+  "condition": {
+   "type": "streak",
+   "value": 3
+  },
+  "icon": "flame"
+ },
+ {
+  "id": "consistency-7",
+  "name": "Week Warrior",
+  "description": "Reach a 7-day streak.",
+  "condition": {
+   "type": "streak",
+   "value": 7
+  },
+  "icon": "flame"
+ },
+ {
+  "id": "workouts-10",
+  "name": "Ten Sessions",
+  "description": "Log 10 workouts.",
+  "condition": {
+   "type": "workouts",
+   "value": 10
+  },
+  "icon": "trophy"
+ },
+ {
+  "id": "tasks-50",
+  "name": "Main Character Energy",
+  "description": "Complete 50 daily tasks.",
+  "condition": {
+   "type": "tasks_completed",
+   "value": 50
+  },
+  "icon": "star"
+ },
+ {
+  "id": "pr-1",
+  "name": "New Record",
+  "description": "Set your first personal best.",
+  "condition": {
+   "type": "personal_bests",
+   "value": 1
+  },
+  "icon": "ribbon"
+ },
+ {
+  "id": "habits-30",
+  "name": "Habit Builder",
+  "description": "Log 30 habit check-ins.",
+  "condition": {
+   "type": "habit_logs",
+   "value": 30
+  },
+  "icon": "checkmark-done"
+ },
+ {
+  "id": "reflection-5",
+  "name": "Inner Work",
+  "description": "Write 5 reflections.",
+  "condition": {
+   "type": "reflections",
+   "value": 5
+  },
+  "icon": "create"
+ },
+ {
+  "id": "perfect-week",
+  "name": "Perfect Week",
+  "description": "Complete every planned activity in a week.",
+  "condition": {
+   "type": "perfect_week",
+   "value": 1
+  },
+  "icon": "medal"
+ }
+]

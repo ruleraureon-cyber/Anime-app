@@ -1,0 +1,50 @@
+{
+ "am": [
+  {
+   "step": "Cleanse",
+   "detail": "Rinse with lukewarm water or use a gentle cleanser."
+  },
+  {
+   "step": "Moisturise",
+   "detail": "Light moisturiser suited to your skin."
+  },
+  {
+   "step": "Apply SPF",
+   "detail": "Broad-spectrum SPF 30 or higher, every day."
+  }
+ ],
+ "pm": [
+  {
+   "step": "Cleanse",
+   "detail": "Gentle cleanser to remove sunscreen and sweat."
+  },
+  {
+   "step": "Treat (optional)",
+   "detail": "Introduce one active ingredient at a time, slowly. Patch test first."
+  },
+  {
+   "step": "Moisturise",
+   "detail": "Moisturiser to support your skin barrier."
+  }
+ ],
+ "byType": {
+  "oily": "Choose gel or oil-free moisturiser; cleanse after training.",
+  "dry": "Choose a richer cream; avoid hot water.",
+  "combination": "Light moisturiser; richer cream only where you're dry.",
+  "sensitive": "Fragrance-free products; introduce one new product at a time.",
+  "normal": "Keep it simple and consistent.",
+  "unsure": "Start with the basic routine and notice how your skin feels."
+ },
+ "grooming": [
+  "Trim or shape facial hair every 3\u20135 days, or shave with a sharp blade.",
+  "Keep nails short and clean.",
+  "Tidy brows if you like (remove strays only).",
+  "Use deodorant daily and wash gym clothes after each session."
+ ],
+ "posture": [
+  "Stack ears over shoulders over hips.",
+  "Do wall angels daily.",
+  "Set an hourly reminder to reset your posture when sitting."
+ ],
+ "disclaimer": "AURA provides general cosmetic routines, not medical advice. See a doctor or dermatologist for persistent skin conditions."
+}

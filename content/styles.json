@@ -1,0 +1,578 @@
+[
+ {
+  "id": "dark-minimal",
+  "name": "Dark minimal",
+  "palette": [
+   "#0A0A0A",
+   "#2B2B2B",
+   "#FFFFFF"
+  ],
+  "keyPieces": [
+   {
+    "item": "Heavyweight black tee",
+    "budget": "Supermarket or high-street basics",
+    "premium": "Premium heavyweight cotton brand"
+   },
+   {
+    "item": "Black overshirt or long coat",
+    "budget": "High-street overshirt",
+    "premium": "Wool-blend long coat"
+   },
+   {
+    "item": "Tapered black trousers",
+    "budget": "High-street tapered chinos",
+    "premium": "Tailored wool trousers"
+   },
+   {
+    "item": "Clean black or white trainers",
+    "budget": "Canvas trainers",
+    "premium": "Leather minimalist trainers"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Shadow day",
+    "pieces": [
+     "Black tee",
+     "Black overshirt",
+     "Tapered trousers",
+     "White trainers"
+    ]
+   },
+   {
+    "name": "Night coat",
+    "pieces": [
+     "Black roll-neck",
+     "Long coat",
+     "Black trousers",
+     "Black boots"
+    ]
+   }
+  ],
+  "tips": [
+   "Fit matters more than brand.",
+   "Stick to 2\u20133 colours."
+  ]
+ },
+ {
+  "id": "clean-tailored",
+  "name": "Clean tailored",
+  "palette": [
+   "#FFFFFF",
+   "#1C2333",
+   "#8A8A8A"
+  ],
+  "keyPieces": [
+   {
+    "item": "Crisp white shirt",
+    "budget": "Non-iron high-street shirt",
+    "premium": "Oxford cotton shirt"
+   },
+   {
+    "item": "Dark fitted trousers",
+    "budget": "Slim chinos",
+    "premium": "Tailored trousers"
+   },
+   {
+    "item": "Neck scarf or bandana",
+    "budget": "Cotton bandana",
+    "premium": "Silk scarf"
+   },
+   {
+    "item": "Leather boots",
+    "budget": "Faux-leather boots",
+    "premium": "Leather Chelsea boots"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Captain's order",
+    "pieces": [
+     "White shirt",
+     "Dark trousers",
+     "Neck scarf",
+     "Boots"
+    ]
+   }
+  ],
+  "tips": [
+   "Iron or steam your shirt.",
+   "Keep accessories minimal."
+  ]
+ },
+ {
+  "id": "utility-neutral",
+  "name": "Utility neutral",
+  "palette": [
+   "#5B5B4E",
+   "#D8D2C4",
+   "#A3122A"
+  ],
+  "keyPieces": [
+   {
+    "item": "Cargo or utility trousers",
+    "budget": "High-street cargo",
+    "premium": "Technical-fabric utility trousers"
+   },
+   {
+    "item": "Fitted neutral top",
+    "budget": "Basic ribbed top",
+    "premium": "Merino fitted top"
+   },
+   {
+    "item": "One red accent (scarf, bag or cap)",
+    "budget": "Thrifted scarf",
+    "premium": "Wool scarf"
+   },
+   {
+    "item": "Utility jacket",
+    "budget": "High-street field jacket",
+    "premium": "Waxed cotton jacket"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Scout",
+    "pieces": [
+     "Fitted top",
+     "Cargo trousers",
+     "Utility jacket",
+     "Red scarf"
+    ]
+   }
+  ],
+  "tips": [
+   "Neutrals first; add one bold accent."
+  ]
+ },
+ {
+  "id": "contrast-street",
+  "name": "Contrast street",
+  "palette": [
+   "#0A0A0A",
+   "#F2F0EA"
+  ],
+  "keyPieces": [
+   {
+    "item": "Fitted black tee or compression top",
+    "budget": "Basic fitted tee",
+    "premium": "Premium fitted tee"
+   },
+   {
+    "item": "Loose light trousers",
+    "budget": "Wide-leg chinos",
+    "premium": "Linen wide-leg trousers"
+   },
+   {
+    "item": "Slides or minimal trainers",
+    "budget": "Basic slides",
+    "premium": "Leather trainers"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Off duty",
+    "pieces": [
+     "Fitted black tee",
+     "Loose white trousers",
+     "Slides"
+    ]
+   }
+  ],
+  "tips": [
+   "Fitted top + relaxed bottom creates a strong silhouette."
+  ]
+ },
+ {
+  "id": "comfort-basics",
+  "name": "Comfort basics",
+  "palette": [
+   "#F2C200",
+   "#FFFFFF",
+   "#3A3A3A"
+  ],
+  "keyPieces": [
+   {
+    "item": "Hoodie",
+    "budget": "Basic hoodie",
+    "premium": "Loopback cotton hoodie"
+   },
+   {
+    "item": "Joggers",
+    "budget": "Basic joggers",
+    "premium": "Tailored joggers"
+   },
+   {
+    "item": "One bold colour piece",
+    "budget": "Coloured tee",
+    "premium": "Coloured knit"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Weekend hero",
+    "pieces": [
+     "Yellow tee",
+     "Grey joggers",
+     "White trainers"
+    ]
+   }
+  ],
+  "tips": [
+   "Comfort can still look intentional: choose clean, well-fitting pieces."
+  ]
+ },
+ {
+  "id": "athleisure",
+  "name": "Athleisure",
+  "palette": [
+   "#2E7D32",
+   "#111111",
+   "#FF8F00"
+  ],
+  "keyPieces": [
+   {
+    "item": "Training top",
+    "budget": "Sports-store own brand",
+    "premium": "Performance brand top"
+   },
+   {
+    "item": "Track jacket",
+    "budget": "Basic track jacket",
+    "premium": "Technical track jacket"
+   },
+   {
+    "item": "Running shoes",
+    "budget": "Entry running shoes",
+    "premium": "Cushioned running shoes"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Training day",
+    "pieces": [
+     "Training top",
+     "Track jacket",
+     "Joggers",
+     "Running shoes"
+    ]
+   }
+  ],
+  "tips": [
+   "Keep gym clothes fresh and well-fitting."
+  ]
+ },
+ {
+  "id": "structured-statement",
+  "name": "Structured statement",
+  "palette": [
+   "#A3122A",
+   "#1A1A1A",
+   "#C9A227"
+  ],
+  "keyPieces": [
+   {
+    "item": "Tailored blazer",
+    "budget": "High-street blazer",
+    "premium": "Wool tailored blazer"
+   },
+   {
+    "item": "Statement-colour piece",
+    "budget": "Coloured top",
+    "premium": "Silk blouse"
+   },
+   {
+    "item": "Straight trousers or skirt",
+    "budget": "High-street",
+    "premium": "Tailored"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Guild master",
+    "pieces": [
+     "Blazer",
+     "Red top",
+     "Straight trousers",
+     "Boots"
+    ]
+   }
+  ],
+  "tips": [
+   "Strong shoulders and one statement colour create presence."
+  ]
+ },
+ {
+  "id": "dark-elegant",
+  "name": "Dark elegant",
+  "palette": [
+   "#0B0B0B",
+   "#8E1B3A",
+   "#C9A227"
+  ],
+  "keyPieces": [
+   {
+    "item": "Black midi dress",
+    "budget": "High-street midi dress",
+    "premium": "Crepe midi dress"
+   },
+   {
+    "item": "Fitted knitwear",
+    "budget": "Basic fine knit",
+    "premium": "Merino or cashmere knit"
+   },
+   {
+    "item": "Gold accent (hairband, earrings)",
+    "budget": "Gold-tone accessories",
+    "premium": "Gold-plated jewellery"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Thorn princess",
+    "pieces": [
+     "Black midi dress",
+     "Gold hairband",
+     "Heeled boots"
+    ]
+   }
+  ],
+  "tips": [
+   "Choose one refined accent and keep the rest simple."
+  ]
+ },
+ {
+  "id": "relaxed-suiting",
+  "name": "Relaxed suiting",
+  "palette": [
+   "#1F3E7A",
+   "#E3B505",
+   "#111111"
+  ],
+  "keyPieces": [
+   {
+    "item": "Unstructured blazer",
+    "budget": "High-street unlined blazer",
+    "premium": "Unstructured wool blazer"
+   },
+   {
+    "item": "Coloured shirt",
+    "budget": "Basic shirt",
+    "premium": "Cotton poplin shirt"
+   },
+   {
+    "item": "Skinny tie (optional)",
+    "budget": "Thrifted",
+    "premium": "Silk"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Bounty hunter",
+    "pieces": [
+     "Blue blazer",
+     "Yellow shirt",
+     "Dark trousers",
+     "Loafers"
+    ]
+   }
+  ],
+  "tips": [
+   "Wear suiting loosely: open collar, relaxed fit."
+  ]
+ },
+ {
+  "id": "smart-preppy",
+  "name": "Smart preppy",
+  "palette": [
+   "#7A5C1E",
+   "#FFFFFF",
+   "#2B3A55"
+  ],
+  "keyPieces": [
+   {
+    "item": "Oxford shirt",
+    "budget": "High-street Oxford",
+    "premium": "Heavy Oxford cotton"
+   },
+   {
+    "item": "Knit vest or jumper",
+    "budget": "Basic knit",
+    "premium": "Lambswool knit"
+   },
+   {
+    "item": "Chinos",
+    "budget": "High-street chinos",
+    "premium": "Twill chinos"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Top student",
+    "pieces": [
+     "Oxford shirt",
+     "Knit vest",
+     "Chinos",
+     "Loafers"
+    ]
+   }
+  ],
+  "tips": [
+   "Neat and pressed is the whole look."
+  ]
+ },
+ {
+  "id": "romantic-classic",
+  "name": "Romantic classic",
+  "palette": [
+   "#2D4C8C",
+   "#FFFFFF",
+   "#2E8B57"
+  ],
+  "keyPieces": [
+   {
+    "item": "High-neck blouse",
+    "budget": "High-street blouse",
+    "premium": "Cotton lace blouse"
+   },
+   {
+    "item": "Long A-line skirt",
+    "budget": "High-street skirt",
+    "premium": "Wool skirt"
+   },
+   {
+    "item": "Statement brooch",
+    "budget": "Vintage brooch",
+    "premium": "Designer brooch"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Letter day",
+    "pieces": [
+     "White blouse",
+     "Blue jacket",
+     "Long skirt",
+     "Brooch"
+    ]
+   }
+  ],
+  "tips": [
+   "Classic shapes, one meaningful accessory."
+  ]
+ },
+ {
+  "id": "pattern-layer",
+  "name": "Pattern layer",
+  "palette": [
+   "#1E5E4E",
+   "#111111",
+   "#7A1F2B"
+  ],
+  "keyPieces": [
+   {
+    "item": "Check or plaid overshirt",
+    "budget": "High-street flannel",
+    "premium": "Wool check overshirt"
+   },
+   {
+    "item": "Dark base layers",
+    "budget": "Basic tee and trousers",
+    "premium": "Premium basics"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Breath of water",
+    "pieces": [
+     "Check overshirt",
+     "Black tee",
+     "Dark trousers"
+    ]
+   }
+  ],
+  "tips": [
+   "Let one patterned layer be the focus over plain basics."
+  ]
+ },
+ {
+  "id": "bold-summer",
+  "name": "Bold summer",
+  "palette": [
+   "#D2691E",
+   "#1E90FF",
+   "#FFFFFF"
+  ],
+  "keyPieces": [
+   {
+    "item": "Bright top",
+    "budget": "High-street",
+    "premium": "Linen"
+   },
+   {
+    "item": "Denim shorts or skirt",
+    "budget": "High-street",
+    "premium": "Premium denim"
+   },
+   {
+    "item": "Sunglasses",
+    "budget": "UV400 budget pair",
+    "premium": "Polarised pair"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Navigator",
+    "pieces": [
+     "Striped top",
+     "Denim skirt",
+     "Sandals",
+     "Sunglasses"
+    ]
+   }
+  ],
+  "tips": [
+   "Rotate outfits and experiment with colour."
+  ]
+ },
+ {
+  "id": "earth-layers",
+  "name": "Earth layers",
+  "palette": [
+   "#2F5D2F",
+   "#6B4F2A",
+   "#EDE6D6"
+  ],
+  "keyPieces": [
+   {
+    "item": "Open overshirt",
+    "budget": "High-street linen shirt",
+    "premium": "Linen overshirt"
+   },
+   {
+    "item": "Wide-waist trousers",
+    "budget": "High-street",
+    "premium": "Pleated trousers"
+   },
+   {
+    "item": "Green accent",
+    "budget": "Green tee",
+    "premium": "Green knit"
+   }
+  ],
+  "outfits": [
+   {
+    "name": "Swordsman",
+    "pieces": [
+     "Open linen shirt",
+     "White tee",
+     "Pleated trousers",
+     "Boots"
+    ]
+   }
+  ],
+  "tips": [
+   "Earth tones are easy to combine."
+  ]
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {"route": "/home", "label": "Home", "description": "Today's plan, progress and next action"},
+ {"route": "/discover", "label": "Discover", "description": "Search and choose anime character inspirations"},
+ {"route": "/transformation", "label": "My Transformation", "description": "Your six transformation categories"},
+ {"route": "/profile", "label": "Profile", "description": "Account, achievements and settings"},
+ {"route": "/category/physique", "label": "Physique", "description": "Workout programme, exercise guides and training history"},
+ {"route": "/category/appearance", "label": "Appearance", "description": "Skincare, haircare, hairstyles, grooming and posture"},
+ {"route": "/category/fashion", "label": "Fashion", "description": "Outfits, style guides and your wardrobe"},
+ {"route": "/category/nutrition", "label": "Nutrition", "description": "Meal ideas, food logging and hydration"},
+ {"route": "/category/lifestyle", "label": "Lifestyle", "description": "Daily routine, sleep and habits"},
+ {"route": "/category/mindset", "label": "Mindset", "description": "Practices, goals and reflections"},
+ {"route": "/workout", "label": "Start workout", "description": "Log today's workout set by set"},
+ {"route": "/progress", "label": "Progress", "description": "Charts, history, measurements and photos"},
+ {"route": "/achievements", "label": "Achievements", "description": "Milestones and badges"},
+ {"route": "/wardrobe", "label": "Wardrobe", "description": "Clothes you own and saved outfits"},
+ {"route": "/future-self", "label": "Future Self Studio", "description": "Design an original avatar and save looks"},
+ {"route": "/custom-inspiration", "label": "Create inspiration", "description": "Build your own character inspiration"},
+ {"route": "/edit-plan", "label": "Edit goals & schedule", "description": "Change goals, training days and preferences"},
+ {"route": "/notifications", "label": "Reminders", "description": "Configure reminders"},
+ {"route": "/privacy", "label": "Privacy & data", "description": "Consents, export and account deletion"},
+ {"route": "/premium", "label": "Premium", "description": "Plans, subscription and restore purchases"},
+ {"route": "/assistant", "label": "AURA", "description": "Ask AURA Guide or AURA AI"}
+]

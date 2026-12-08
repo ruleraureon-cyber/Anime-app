@@ -1,0 +1,478 @@
+[
+  {
+    "id": "jin-woo",
+    "name": "Sung Jin-Woo",
+    "series": "Solo Leveling",
+    "gender": "male",
+    "tags": ["discipline", "strength", "focus"],
+    "tagline": "From weakest to strongest, one daily quest at a time.",
+    "accent": ["#3B2DBF", "#0B0820"],
+    "canon": {
+      "physique": "Transforms from a frail E-rank hunter into a lean, athletic and powerful build.",
+      "appearance": "Short black hair, calm and serious expression.",
+      "fashion": "Dark, minimal clothing; long black coat in later arcs.",
+      "personality": "Quiet, determined, protective of family.",
+      "discipline": "Completes a daily training quest (100 push-ups, 100 sit-ups, 100 squats and a 10 km run) without exception.",
+      "lifestyle": "Single-minded focus on growth and on protecting the people close to him."
+    },
+    "interpretation": {
+      "physique": "Lean athletic build developed through consistent bodyweight training and running. Prioritise daily consistency over intensity.",
+      "appearance": "Clean, low-maintenance look: short textured crop, clear skin routine, good sleep.",
+      "hairstyle": "Short textured crop with natural fringe.",
+      "fashion": "Monochrome dark layers: black tee, black overshirt or long coat, tapered trousers.",
+      "mindset": "Daily non-negotiables. Small quests completed every day compound into large change.",
+      "lifestyle": "Fixed daily training window, early nights, a single clear priority per day."
+    },
+    "realism": { "level": "achievable", "note": "A lean athletic build is realistic with consistent training. The daily quest volume is a long-term target: AURA scales it to your level and adds rest days." },
+    "hints": { "physiqueFocus": "athletic", "hairstyles": ["textured-crop"], "styles": ["dark-minimal"], "mindset": ["daily-quest", "evening-review"], "habits": ["daily-quest", "sleep-8h"] },
+    "similar": ["saitama", "rock-lee", "levi"]
+  },
+  {
+    "id": "levi",
+    "name": "Levi Ackerman",
+    "series": "Attack on Titan",
+    "gender": "male",
+    "tags": ["discipline", "strength", "style"],
+    "tagline": "Precision, cleanliness and controlled strength.",
+    "accent": ["#2E3B4E", "#090B10"],
+    "canon": {
+      "physique": "Short, compact and extremely muscular for his size; renowned for agility and strength.",
+      "appearance": "Neat undercut with a centre part, sharp eyes, composed expression.",
+      "fashion": "Survey Corps uniform with harness straps; a white cravat; crisp, clean civilian clothes.",
+      "personality": "Blunt, calm under pressure, fiercely loyal to his squad.",
+      "discipline": "Known for his obsession with cleanliness and order.",
+      "lifestyle": "Orderly routines, tea, a meticulously clean environment."
+    },
+    "interpretation": {
+      "physique": "Compact, defined, functional strength. Bodyweight mastery, core strength and agility work.",
+      "appearance": "Sharp grooming: maintained undercut, tidy brows, consistent skincare.",
+      "hairstyle": "Undercut with centre part.",
+      "fashion": "Clean tailored basics: crisp white shirt, dark fitted trousers, minimal accessories, neck scarf as an accent.",
+      "mindset": "Order creates calm. Clean space, clear mind; composure in hard moments.",
+      "lifestyle": "Ten-minute daily reset of your space; consistent morning routine."
+    },
+    "realism": { "level": "aspirational", "note": "Low body fat with dense muscle takes years of training and careful nutrition. A defined, strong build is a realistic direction." },
+    "hints": { "physiqueFocus": "strength", "hairstyles": ["undercut-centre-part"], "styles": ["clean-tailored"], "mindset": ["space-reset", "composure-breathing"], "habits": ["space-reset", "skincare-am"] },
+    "similar": ["mikasa", "jin-woo", "spike"]
+  },
+  {
+    "id": "mikasa",
+    "name": "Mikasa Ackerman",
+    "series": "Attack on Titan",
+    "gender": "female",
+    "tags": ["strength", "resilience", "discipline"],
+    "tagline": "Quiet strength, unwavering resilience.",
+    "accent": ["#7A1F2B", "#0F0709"],
+    "canon": {
+      "physique": "Exceptionally athletic and muscular, with visible core definition.",
+      "appearance": "Black hair cut to a short bob, calm and focused expression.",
+      "fashion": "Survey Corps uniform; her signature red scarf.",
+      "personality": "Reserved, protective, decisive in action.",
+      "discipline": "Top of her training class; trains relentlessly.",
+      "lifestyle": "Devoted to protecting the people she cares about."
+    },
+    "interpretation": {
+      "physique": "Athletic strength with a strong core. Full-body strength training plus conditioning.",
+      "appearance": "Low-maintenance sleek bob, simple skincare, strong posture.",
+      "hairstyle": "Sleek chin-length bob.",
+      "fashion": "Utility-inspired neutrals with one bold red accent piece.",
+      "mindset": "Calm resilience: act on what you can control; protect your priorities.",
+      "lifestyle": "Training as a non-negotiable appointment; recovery taken seriously."
+    },
+    "realism": { "level": "aspirational", "note": "Visible abdominal definition depends on genetics and body fat, and very low body fat is not healthy for everyone. Athletic strength and a strong core are achievable goals." },
+    "hints": { "physiqueFocus": "athletic", "hairstyles": ["sleek-bob"], "styles": ["utility-neutral"], "mindset": ["control-circle", "composure-breathing"], "habits": ["sleep-8h", "mobility-10"] },
+    "similar": ["maki", "levi", "erza"]
+  },
+  {
+    "id": "toji",
+    "name": "Toji Fushiguro",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "tags": ["strength", "style"],
+    "tagline": "Raw physical power, relaxed confidence.",
+    "accent": ["#3A2A1E", "#0A0806"],
+    "canon": {
+      "physique": "Extremely muscular and powerful; his abilities rely entirely on physical strength.",
+      "appearance": "Short messy black hair, a scar at the corner of his mouth.",
+      "fashion": "Fitted black top with loose white trousers.",
+      "personality": "Laid-back, confident, unpredictable.",
+      "discipline": "Peak physical condition is central to his character.",
+      "lifestyle": "Lives on his own terms; not a role model for lifestyle choices."
+    },
+    "interpretation": {
+      "physique": "Muscular, powerful build. Progressive strength training with compound lifts and adequate protein.",
+      "appearance": "Effortless messy short hair; simple grooming.",
+      "hairstyle": "Messy short crop.",
+      "fashion": "Fitted dark tee with relaxed light trousers: strong silhouette contrast.",
+      "mindset": "Confidence that comes from competence. Train the body, carry yourself calmly.",
+      "lifestyle": "AURA takes inspiration from his physique and style only."
+    },
+    "realism": { "level": "fictional", "note": "His proportions are stylised beyond typical natural human limits. AURA uses him as inspiration for a muscular, powerful build, not as an exact target." },
+    "hints": { "physiqueFocus": "strength", "hairstyles": ["messy-crop"], "styles": ["contrast-street"], "mindset": ["competence-confidence"], "habits": ["protein-target", "sleep-8h"] },
+    "similar": ["baki", "zoro", "levi"]
+  },
+  {
+    "id": "saitama",
+    "name": "Saitama",
+    "series": "One Punch Man",
+    "gender": "male",
+    "tags": ["discipline", "mindset"],
+    "tagline": "Ordinary routine, extraordinary consistency.",
+    "accent": ["#B8860B", "#120D02"],
+    "canon": {
+      "physique": "Average-looking, lean build that hides overwhelming strength.",
+      "appearance": "Completely bald, often a deadpan expression.",
+      "fashion": "Yellow jumpsuit, white cape, red gloves and boots; casual clothes at home.",
+      "personality": "Unbothered, humble, bored by his own strength.",
+      "discipline": "Attributes his strength to 100 push-ups, 100 sit-ups, 100 squats and a 10 km run every day.",
+      "lifestyle": "Simple life, budget-conscious, enjoys supermarket sales."
+    },
+    "interpretation": {
+      "physique": "Lean general fitness from a simple, repeatable daily routine.",
+      "appearance": "Ultra low-maintenance grooming; scalp and skin care with SPF.",
+      "hairstyle": "Buzz cut or clean shave.",
+      "fashion": "Comfortable basics; one bold colour piece for fun.",
+      "mindset": "Remove drama from training. Show up, do the routine, go home.",
+      "lifestyle": "Simple, frugal, consistent."
+    },
+    "realism": { "level": "achievable", "note": "The routine itself is a real (and demanding) long-term target. The superhuman results are fiction." },
+    "hints": { "physiqueFocus": "endurance", "hairstyles": ["buzz-cut"], "styles": ["comfort-basics"], "mindset": ["daily-quest"], "habits": ["daily-quest", "budget-meal"] },
+    "similar": ["jin-woo", "rock-lee", "tanjiro"]
+  },
+  {
+    "id": "gojo",
+    "name": "Satoru Gojo",
+    "series": "Jujutsu Kaisen",
+    "gender": "male",
+    "tags": ["style", "mindset"],
+    "tagline": "Effortless confidence and signature style.",
+    "accent": ["#3BA7FF", "#070C1A"],
+    "canon": {
+      "physique": "Very tall and lean.",
+      "appearance": "White spiky hair, bright blue eyes usually covered by a blindfold or dark glasses.",
+      "fashion": "Black high-collared uniform; round dark sunglasses in casual looks.",
+      "personality": "Playful, supremely confident, devoted teacher.",
+      "discipline": "Takes the future of his students seriously.",
+      "lifestyle": "Has a well-known sweet tooth."
+    },
+    "interpretation": {
+      "physique": "Long, lean silhouette: posture, mobility and light strength work.",
+      "appearance": "Statement hair, good posture, confident presence.",
+      "hairstyle": "Textured volume on top, shorter sides (colour optional).",
+      "fashion": "All-black high-neck layers with one signature accessory such as round sunglasses.",
+      "mindset": "Confidence and generosity: invest in teaching others.",
+      "lifestyle": "Mentorship: share one thing you learned each week."
+    },
+    "realism": { "level": "achievable", "note": "His style is very achievable. Height is not trainable; posture is." },
+    "hints": { "physiqueFocus": "lean", "hairstyles": ["textured-volume"], "styles": ["dark-minimal"], "mindset": ["teach-one"], "habits": ["posture-check"] },
+    "similar": ["spike", "light", "levi"]
+  },
+  {
+    "id": "maki",
+    "name": "Maki Zen'in",
+    "series": "Jujutsu Kaisen",
+    "gender": "female",
+    "tags": ["strength", "discipline", "resilience"],
+    "tagline": "Proving them wrong through pure training.",
+    "accent": ["#2F6B3F", "#06100A"],
+    "canon": {
+      "physique": "Athletic and strong; relies on physical ability and weapons skill.",
+      "appearance": "Dark green hair in a ponytail, glasses.",
+      "fashion": "School uniform with practical, combat-ready adjustments.",
+      "personality": "Blunt, proud, determined.",
+      "discipline": "Trains relentlessly to overcome the limits others put on her.",
+      "lifestyle": "Driven by proving her worth on her own terms."
+    },
+    "interpretation": {
+      "physique": "Functional athletic strength: compound lifts, conditioning, agility.",
+      "appearance": "Practical ponytail, glasses as a style statement.",
+      "hairstyle": "High practical ponytail.",
+      "fashion": "Sporty-practical: joggers or cargo trousers, fitted tops, functional layers.",
+      "mindset": "Turn doubt into fuel. Train for yourself, not for approval.",
+      "lifestyle": "Structured training blocks and honest progress tracking."
+    },
+    "realism": { "level": "achievable", "note": "An athletic, strong build is very achievable with consistent training." },
+    "hints": { "physiqueFocus": "athletic", "hairstyles": ["high-ponytail"], "styles": ["utility-neutral"], "mindset": ["control-circle", "evening-review"], "habits": ["mobility-10", "protein-target"] },
+    "similar": ["mikasa", "erza", "rock-lee"]
+  },
+  {
+    "id": "rock-lee",
+    "name": "Rock Lee",
+    "series": "Naruto",
+    "gender": "male",
+    "tags": ["discipline", "endurance", "mindset"],
+    "tagline": "Hard work beats talent when talent doesn't work hard.",
+    "accent": ["#2E7D32", "#071107"],
+    "canon": {
+      "physique": "Lean and athletic, specialising in physical martial arts.",
+      "appearance": "Bowl haircut, thick eyebrows.",
+      "fashion": "Green jumpsuit with orange leg warmers.",
+      "personality": "Enthusiastic, earnest, never gives up.",
+      "discipline": "Sets himself extreme training challenges and keeps his promises.",
+      "lifestyle": "Training is his way of life."
+    },
+    "interpretation": {
+      "physique": "Endurance and bodyweight skill: running, calisthenics, flexibility.",
+      "appearance": "Energetic, clean-cut look.",
+      "hairstyle": "Neat rounded crop.",
+      "fashion": "Sporty athleisure in bold colour.",
+      "mindset": "Effort is a skill. Keep promises to yourself, especially small ones.",
+      "lifestyle": "Daily movement, early starts."
+    },
+    "realism": { "level": "achievable", "note": "Endurance and calisthenics skill are achievable. Avoid his 'extreme challenge' habit; AURA progresses gradually." },
+    "hints": { "physiqueFocus": "endurance", "hairstyles": ["textured-crop"], "styles": ["athleisure"], "mindset": ["daily-quest", "promise-keeping"], "habits": ["daily-quest", "mobility-10"] },
+    "similar": ["saitama", "jin-woo", "tanjiro"]
+  },
+  {
+    "id": "erza",
+    "name": "Erza Scarlet",
+    "series": "Fairy Tail",
+    "gender": "female",
+    "tags": ["strength", "discipline", "style"],
+    "tagline": "Armoured in discipline, leading from the front.",
+    "accent": ["#A3122A", "#13040A"],
+    "canon": {
+      "physique": "Strong, athletic warrior.",
+      "appearance": "Long scarlet hair.",
+      "fashion": "Changes between many sets of armour; often seen in armour with a blue skirt.",
+      "personality": "Strict, honourable, caring towards her guild.",
+      "discipline": "Holds herself and others to high standards.",
+      "lifestyle": "Leads by example; loves strawberry cake."
+    },
+    "interpretation": {
+      "physique": "Strong, athletic build: compound strength and conditioning.",
+      "appearance": "Healthy long hair care; confident posture.",
+      "hairstyle": "Long layers with volume.",
+      "fashion": "Structured pieces: tailored blazer, strong shoulders, a statement colour.",
+      "mindset": "High standards with kindness. Lead by example.",
+      "lifestyle": "Plan the week ahead; protect time for training and the people who matter."
+    },
+    "realism": { "level": "achievable", "note": "A strong athletic build and leadership habits are achievable." },
+    "hints": { "physiqueFocus": "strength", "hairstyles": ["long-layers"], "styles": ["structured-statement"], "mindset": ["weekly-plan", "teach-one"], "habits": ["weekly-plan", "haircare-weekly"] },
+    "similar": ["mikasa", "maki", "yor"]
+  },
+  {
+    "id": "yor",
+    "name": "Yor Forger",
+    "series": "Spy x Family",
+    "gender": "female",
+    "tags": ["elegance", "strength", "style"],
+    "tagline": "Elegance on the surface, strength underneath.",
+    "accent": ["#8E1B3A", "#10040A"],
+    "canon": {
+      "physique": "Slender but extraordinarily strong and agile.",
+      "appearance": "Long black hair, red eyes, gentle expression.",
+      "fashion": "Elegant black dress with rose motifs in her work persona; modest office wear day-to-day.",
+      "personality": "Kind, polite, unexpectedly fierce.",
+      "discipline": "Highly trained and precise.",
+      "lifestyle": "Balances work, family and her secret life."
+    },
+    "interpretation": {
+      "physique": "Lean, toned, mobile: Pilates-style core work, strength and flexibility.",
+      "appearance": "Sleek long hair, defined brows, polished but soft look.",
+      "hairstyle": "Sleek long hair with a gold hairband or half-up style.",
+      "fashion": "Elegant dark dresses, fitted knitwear, one refined accent (red or gold).",
+      "mindset": "Gentle strength: kindness and boundaries can coexist.",
+      "lifestyle": "Balance: protect time for family, work and self."
+    },
+    "realism": { "level": "achievable", "note": "A lean, strong, mobile build and elegant style are achievable." },
+    "hints": { "physiqueFocus": "mobility", "hairstyles": ["sleek-long"], "styles": ["dark-elegant"], "mindset": ["boundaries"], "habits": ["mobility-10", "skincare-pm"] },
+    "similar": ["violet", "erza", "nami"]
+  },
+  {
+    "id": "spike",
+    "name": "Spike Spiegel",
+    "series": "Cowboy Bebop",
+    "gender": "male",
+    "tags": ["style", "focus"],
+    "tagline": "Relaxed cool with martial-arts sharpness.",
+    "accent": ["#1F3E7A", "#060A14"],
+    "canon": {
+      "physique": "Tall, lean and agile; a skilled martial artist (Jeet Kune Do).",
+      "appearance": "Fluffy dark green hair, relaxed posture.",
+      "fashion": "Blue suit, yellow shirt, narrow tie.",
+      "personality": "Laid-back, witty, haunted by the past.",
+      "discipline": "Keeps his fighting skills sharp.",
+      "lifestyle": "Drifter; not a lifestyle role model."
+    },
+    "interpretation": {
+      "physique": "Lean and agile: martial-arts style conditioning, mobility and footwork.",
+      "appearance": "Voluminous natural hair; effortless grooming.",
+      "hairstyle": "Voluminous natural mop.",
+      "fashion": "Relaxed suiting: unstructured blazer, open collar or skinny tie, colour contrast.",
+      "mindset": "Stay loose. Calm focus beats tension.",
+      "lifestyle": "AURA borrows his style and movement, not his habits."
+    },
+    "realism": { "level": "achievable", "note": "A lean, agile build and his signature style are achievable." },
+    "hints": { "physiqueFocus": "lean", "hairstyles": ["voluminous-mop"], "styles": ["relaxed-suiting"], "mindset": ["composure-breathing"], "habits": ["mobility-10"] },
+    "similar": ["gojo", "levi", "light"]
+  },
+  {
+    "id": "light",
+    "name": "Light Yagami",
+    "series": "Death Note",
+    "gender": "male",
+    "tags": ["focus", "style", "mindset"],
+    "tagline": "Academic excellence and sharp presentation.",
+    "accent": ["#7A5C1E", "#0E0A03"],
+    "canon": {
+      "physique": "Slim, average build.",
+      "appearance": "Neat light-brown hair with a side fringe.",
+      "fashion": "Smart school uniform; tidy shirts, sweaters and trousers.",
+      "personality": "Brilliant, calculating; the series' antagonist.",
+      "discipline": "Top student nationally; meticulous planner.",
+      "lifestyle": "Studies intensively. His actions are not a role model."
+    },
+    "interpretation": {
+      "physique": "Slim, healthy build: light strength and daily walking.",
+      "appearance": "Polished, neat grooming.",
+      "hairstyle": "Neat side-swept fringe.",
+      "fashion": "Smart-casual preppy: shirts, knit vests, chinos.",
+      "mindset": "Strategic thinking and study discipline, used ethically.",
+      "lifestyle": "Deep-work study blocks and weekly planning."
+    },
+    "realism": { "level": "achievable", "note": "AURA only draws on his study discipline and presentation, never on his actions." },
+    "hints": { "physiqueFocus": "lean", "hairstyles": ["side-swept"], "styles": ["smart-preppy"], "mindset": ["deep-work", "weekly-plan"], "habits": ["deep-work", "reading-20"] },
+    "similar": ["gojo", "violet", "spike"]
+  },
+  {
+    "id": "violet",
+    "name": "Violet Evergarden",
+    "series": "Violet Evergarden",
+    "gender": "female",
+    "tags": ["elegance", "focus", "mindset"],
+    "tagline": "Grace, precision and learning what words mean.",
+    "accent": ["#2D4C8C", "#060A16"],
+    "canon": {
+      "physique": "Slender; a former soldier with prosthetic arms.",
+      "appearance": "Blonde hair in braids tied up, blue eyes.",
+      "fashion": "Elegant Victorian-inspired dress, emerald brooch, blue jacket.",
+      "personality": "Formal, earnest, gradually learning to understand emotions.",
+      "discipline": "Masters typewriting and letter-writing through dedicated practice.",
+      "lifestyle": "Devoted to her work as an Auto Memory Doll."
+    },
+    "interpretation": {
+      "physique": "Graceful posture and mobility; light strength training.",
+      "appearance": "Elegant braided updo, polished but natural look.",
+      "hairstyle": "Braided updo.",
+      "fashion": "Romantic-classic: high-neck blouses, long skirts, a statement brooch.",
+      "mindset": "Emotional vocabulary: reflect and write daily.",
+      "lifestyle": "Daily writing practice; learning a skill deliberately."
+    },
+    "realism": { "level": "achievable", "note": "Her posture, style and practice habits are fully achievable." },
+    "hints": { "physiqueFocus": "mobility", "hairstyles": ["braided-updo"], "styles": ["romantic-classic"], "mindset": ["journaling", "deep-work"], "habits": ["journaling", "posture-check"] },
+    "similar": ["yor", "light", "tanjiro"]
+  },
+  {
+    "id": "tanjiro",
+    "name": "Tanjiro Kamado",
+    "series": "Demon Slayer",
+    "gender": "male",
+    "tags": ["resilience", "discipline", "mindset"],
+    "tagline": "Kindness, breath control and relentless perseverance.",
+    "accent": ["#1E5E4E", "#04100D"],
+    "canon": {
+      "physique": "Lean and athletic swordsman.",
+      "appearance": "Burgundy hair, scar on forehead, hanafuda earrings.",
+      "fashion": "Green-and-black checkered haori over the Demon Slayer uniform.",
+      "personality": "Kind, empathetic, hard-working.",
+      "discipline": "Trains breathing technique until it becomes constant (Total Concentration).",
+      "lifestyle": "Driven by love for his family."
+    },
+    "interpretation": {
+      "physique": "Lean athletic conditioning: endurance, strength and breathing practice.",
+      "appearance": "Natural, friendly, clean look.",
+      "hairstyle": "Short layered natural cut.",
+      "fashion": "Patterned outer layer (check or plaid) over dark basics.",
+      "mindset": "Perseverance with kindness. Breathe, focus, try again.",
+      "lifestyle": "Daily breathing practice; family time."
+    },
+    "realism": { "level": "achievable", "note": "His conditioning and breathing practice are realistic. Breathing drills are for focus, not a medical treatment." },
+    "hints": { "physiqueFocus": "endurance", "hairstyles": ["textured-crop"], "styles": ["pattern-layer"], "mindset": ["box-breathing", "evening-review"], "habits": ["box-breathing", "sleep-8h"] },
+    "similar": ["rock-lee", "jin-woo", "saitama"]
+  },
+  {
+    "id": "nami",
+    "name": "Nami",
+    "series": "One Piece",
+    "gender": "female",
+    "tags": ["style", "focus"],
+    "tagline": "Confident style and a brilliant navigator's mind.",
+    "accent": ["#D2691E", "#140902"],
+    "canon": {
+      "physique": "Slim and athletic.",
+      "appearance": "Long orange hair, tattoo on her left shoulder.",
+      "fashion": "Bold, summery outfits that change frequently.",
+      "personality": "Smart, sharp, money-savvy, caring beneath the surface.",
+      "discipline": "Self-taught navigator and cartographer.",
+      "lifestyle": "Plans meticulously; good with money."
+    },
+    "interpretation": {
+      "physique": "Toned and active: mixed training and daily movement.",
+      "appearance": "Healthy long hair, sun protection, glowing skin routine.",
+      "hairstyle": "Long layers with volume.",
+      "fashion": "Bold, bright summer style; experiment and rotate outfits.",
+      "mindset": "Plan your route. Skills and money both reward careful planning.",
+      "lifestyle": "Weekly planning and budgeting."
+    },
+    "realism": { "level": "achievable", "note": "Her style and planning habits are achievable. Her stylised proportions are an art style, not a target." },
+    "hints": { "physiqueFocus": "lean", "hairstyles": ["long-layers"], "styles": ["bold-summer"], "mindset": ["weekly-plan"], "habits": ["weekly-plan", "skincare-am"] },
+    "similar": ["yor", "erza", "violet"]
+  },
+  {
+    "id": "zoro",
+    "name": "Roronoa Zoro",
+    "series": "One Piece",
+    "gender": "male",
+    "tags": ["strength", "discipline"],
+    "tagline": "Heavy training, total commitment, serious recovery.",
+    "accent": ["#2F5D2F", "#060D06"],
+    "canon": {
+      "physique": "Very muscular swordsman.",
+      "appearance": "Short green hair, three earrings on his left ear.",
+      "fashion": "Open shirt or robe, green haramaki (belly band), bandana when fighting.",
+      "personality": "Stoic, loyal, single-minded.",
+      "discipline": "Trains constantly with heavy weights towards his goal.",
+      "lifestyle": "Famous for napping and a terrible sense of direction."
+    },
+    "interpretation": {
+      "physique": "Muscular strength: heavy compound lifts and progressive overload.",
+      "appearance": "Short low-maintenance hair; strong presence.",
+      "hairstyle": "Short crop or buzz.",
+      "fashion": "Relaxed open layers, earth and green tones.",
+      "mindset": "Commit to one big goal and say no to distractions.",
+      "lifestyle": "Respect recovery: sleep is part of training."
+    },
+    "realism": { "level": "aspirational", "note": "Significant muscle takes years. AURA treats his physique as long-term direction and builds recovery in." },
+    "hints": { "physiqueFocus": "strength", "hairstyles": ["buzz-cut"], "styles": ["earth-layers"], "mindset": ["one-goal"], "habits": ["sleep-8h", "protein-target"] },
+    "similar": ["toji", "levi", "jin-woo"]
+  },
+  {
+    "id": "baki",
+    "name": "Baki Hanma",
+    "series": "Baki the Grappler",
+    "gender": "male",
+    "tags": ["strength", "endurance"],
+    "tagline": "Fighting spirit and extreme training (scaled for real life).",
+    "accent": ["#8B2E16", "#120502"],
+    "canon": {
+      "physique": "Extremely muscular, exaggerated martial-arts physique.",
+      "appearance": "Red-brown hair, intense expression.",
+      "fashion": "Simple tank tops and training gear.",
+      "personality": "Driven to surpass his father, the strongest fighter.",
+      "discipline": "Trains in extreme ways.",
+      "lifestyle": "Lives for fighting."
+    },
+    "interpretation": {
+      "physique": "Combat-sport conditioning: strength, power and conditioning circuits.",
+      "appearance": "Simple, athletic grooming.",
+      "hairstyle": "Short textured crop.",
+      "fashion": "Training-wear and athleisure.",
+      "mindset": "Fighting spirit, applied safely.",
+      "lifestyle": "Structured training with deliberate recovery."
+    },
+    "realism": { "level": "fictional", "note": "Baki's anatomy is deliberately exaggerated and is not achievable for humans. AURA never uses it as a body target. Many of his training methods are unsafe and are not recommended." },
+    "hints": { "physiqueFocus": "strength", "hairstyles": ["textured-crop"], "styles": ["athleisure"], "mindset": ["one-goal"], "habits": ["protein-target", "sleep-8h"] },
+    "similar": ["toji", "zoro", "rock-lee"]
+  }
+]

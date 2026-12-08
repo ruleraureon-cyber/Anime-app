@@ -1,0 +1,704 @@
+[
+ {
+  "id": "getting-started-1",
+  "category": "getting-started",
+  "question": "What is AURA?",
+  "answer": "AURA is a personal transformation app inspired by anime characters. You choose characters whose physique, style, discipline or mindset inspire you, and AURA turns that inspiration into a realistic personal plan covering fitness, appearance, fashion, nutrition, lifestyle and mindset. Each day, Home shows you a few simple activities to complete.",
+  "keywords": [
+   "what",
+   "aura",
+   "about",
+   "app"
+  ],
+  "route": "/home"
+ },
+ {
+  "id": "getting-started-2",
+  "category": "getting-started",
+  "question": "How do I create an account?",
+  "answer": "Open AURA, tap Get Started, then enter your email address and a password of at least 8 characters. If cloud sync is enabled in your version of the app, your data is saved to your secure account; otherwise it is stored only on this device.",
+  "keywords": [
+   "create",
+   "account",
+   "sign up",
+   "register"
+  ],
+  "route": null
+ },
+ {
+  "id": "getting-started-3",
+  "category": "getting-started",
+  "question": "How do I get started?",
+  "answer": "After creating your account, answer a few quick onboarding questions (most are optional), pick at least one character inspiration, then review the plan AURA generates. Once you activate it, Home shows today's tasks. Tap the main button on Home to do the next one.",
+  "keywords": [
+   "start",
+   "begin",
+   "get started",
+   "first",
+   "new"
+  ],
+  "route": "/home"
+ },
+ {
+  "id": "getting-started-4",
+  "category": "getting-started",
+  "question": "How do I choose my first character?",
+  "answer": "During onboarding you'll see the character library. Tap a character to read about them, then tap Choose as inspiration and pick which aspects inspire you (physique, appearance, fashion, lifestyle or mindset). You can also do this any time from Discover.",
+  "keywords": [
+   "choose",
+   "first",
+   "character",
+   "pick",
+   "select"
+  ],
+  "route": "/discover"
+ },
+ {
+  "id": "getting-started-5",
+  "category": "getting-started",
+  "question": "Can I skip onboarding?",
+  "answer": "Yes. Every question except your age and main goal can be skipped. If you skip, AURA uses sensible beginner defaults (home training, three 30-minute sessions a week). You can complete or change your answers later in Profile \u2192 Edit goals & schedule.",
+  "keywords": [
+   "skip",
+   "onboarding",
+   "questions"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "getting-started-6",
+  "category": "getting-started",
+  "question": "How do I generate my transformation plan?",
+  "answer": "Your plan is generated automatically at the end of onboarding from your goals, experience, schedule and chosen characters. You can review and edit it before activating. To regenerate it later, go to Profile \u2192 Edit goals & schedule and save your changes.",
+  "keywords": [
+   "generate",
+   "plan",
+   "create plan",
+   "transformation plan"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "characters-7",
+  "category": "characters",
+  "question": "Can I choose multiple characters?",
+  "answer": "Yes. You can combine characters and assign each one a different role, for example one for physique, another for hairstyle and fashion, and a third for mindset. Free accounts can have one active inspiration; Premium allows up to five.",
+  "keywords": [
+   "multiple",
+   "several",
+   "characters",
+   "combine",
+   "more than one"
+  ],
+  "route": "/discover"
+ },
+ {
+  "id": "characters-8",
+  "category": "characters",
+  "question": "Can I change my character?",
+  "answer": "Yes. Open Discover, tap a character, and tap Remove or Choose as inspiration. Your plan updates the next time you save your goals, and AURA asks you to confirm before replacing your current plan.",
+  "keywords": [
+   "change",
+   "character",
+   "switch",
+   "remove"
+  ],
+  "route": "/discover"
+ },
+ {
+  "id": "characters-9",
+  "category": "characters",
+  "question": "How are character recommendations generated?",
+  "answer": "Each character in AURA's library has verified details from their series (appearance, fashion, personality, discipline) kept separate from AURA's real-world interpretation (training style, hairstyle, outfits, habits). Your plan uses the interpretation for the aspects you chose, adjusted for your experience, schedule, equipment and age.",
+  "keywords": [
+   "recommendations",
+   "generated",
+   "how",
+   "character",
+   "work"
+  ],
+  "route": null
+ },
+ {
+  "id": "characters-10",
+  "category": "characters",
+  "question": "Are all character physiques realistic?",
+  "answer": "No. Some anime physiques are stylised beyond what humans can achieve. Every character shows a realism label: Achievable, Aspirational (realistic only with years of work and favourable genetics) or Fictional (not achievable). AURA never uses fictional anatomy as a target; it builds a healthy plan in the same direction.",
+  "keywords": [
+   "realistic",
+   "physique",
+   "achievable",
+   "real",
+   "body"
+  ],
+  "route": null
+ },
+ {
+  "id": "characters-11",
+  "category": "characters",
+  "question": "Can I create my own character inspiration?",
+  "answer": "Yes. In Discover, tap Create your own. Give your inspiration a name and choose its training focus, hairstyle, style and mindset practices. It then works like any other character in your plan.",
+  "keywords": [
+   "create",
+   "own",
+   "custom",
+   "character",
+   "inspiration",
+   "original"
+  ],
+  "route": "/custom-inspiration"
+ },
+ {
+  "id": "fitness-12",
+  "category": "fitness",
+  "question": "Can I train at home?",
+  "answer": "Yes. Choose Home (or Both) as your training location during onboarding or in Edit goals & schedule. AURA then only uses exercises that match the equipment you said you have, including bodyweight-only.",
+  "keywords": [
+   "home",
+   "train",
+   "at home",
+   "bodyweight"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "fitness-13",
+  "category": "fitness",
+  "question": "Do I need gym equipment?",
+  "answer": "No. If you choose no equipment, every workout uses bodyweight exercises. If you have dumbbells, a bench, a pull-up bar or a gym, tell AURA in Edit goals & schedule and your exercises will be updated.",
+  "keywords": [
+   "equipment",
+   "gym",
+   "dumbbells",
+   "need"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "fitness-14",
+  "category": "fitness",
+  "question": "How do I log exercises?",
+  "answer": "Tap Start workout on Home, or open My Transformation \u2192 Physique \u2192 Start workout. For each set, enter your reps (and weight, if used) and tap the tick. A rest timer starts automatically. Tap Finish workout when you're done to save it.",
+  "keywords": [
+   "log",
+   "exercise",
+   "record",
+   "sets",
+   "reps",
+   "workout"
+  ],
+  "route": "/workout"
+ },
+ {
+  "id": "fitness-15",
+  "category": "fitness",
+  "question": "How do I track strength?",
+  "answer": "Every set you log is saved. Progress \u2192 Strength shows your best set for each exercise over time. For weighted exercises AURA shows an estimated one-rep max; for bodyweight exercises it shows your best reps or hold time.",
+  "keywords": [
+   "strength",
+   "track",
+   "progress",
+   "stronger",
+   "pb",
+   "personal best"
+  ],
+  "route": "/progress"
+ },
+ {
+  "id": "fitness-16",
+  "category": "fitness",
+  "question": "What if I miss a workout?",
+  "answer": "That's fine. On Home, tap the workout and choose Reschedule to move it to tomorrow, or Skip and optionally tell AURA why. Missed days never reset your plan. If you've missed several days, ask AURA Guide to adjust your plan; it will propose a lighter restart and only apply it after you confirm.",
+  "keywords": [
+   "miss",
+   "missed",
+   "skip",
+   "workout",
+   "day"
+  ],
+  "route": "/home"
+ },
+ {
+  "id": "fitness-17",
+  "category": "fitness",
+  "question": "How do I change my workout schedule?",
+  "answer": "Go to Profile \u2192 Edit goals & schedule and change your training days, session length or location. AURA generates an updated plan for you to review before it replaces your current one.",
+  "keywords": [
+   "change",
+   "schedule",
+   "workout",
+   "days",
+   "time"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "fitness-18",
+  "category": "fitness",
+  "question": "Is AURA's training advice safe for me?",
+  "answer": "AURA gives general fitness guidance with safety cues and gradual progression. It is not medical advice. If you have an injury, a medical condition, are pregnant or feel pain, dizziness or chest discomfort, stop and consult a qualified health professional before continuing.",
+  "keywords": [
+   "safe",
+   "safety",
+   "injury",
+   "medical",
+   "pain"
+  ],
+  "route": null
+ },
+ {
+  "id": "appearance-19",
+  "category": "appearance",
+  "question": "How do I explore hairstyles?",
+  "answer": "Open My Transformation \u2192 Appearance \u2192 Hairstyles. You'll see hairstyles linked to your characters, with what to ask your barber or stylist, how to style it and how often to trim. You can also try hairstyles on your original avatar in Future Self Studio.",
+  "keywords": [
+   "hairstyle",
+   "hair",
+   "haircut",
+   "explore",
+   "barber"
+  ],
+  "route": "/category/appearance"
+ },
+ {
+  "id": "appearance-20",
+  "category": "appearance",
+  "question": "How do I build a skincare routine?",
+  "answer": "Open My Transformation \u2192 Appearance \u2192 Skin. AURA gives a simple morning and evening routine, adjusted for the skin type you choose. You can add your routines to your daily habits with one tap. These are cosmetic routines, not medical advice.",
+  "keywords": [
+   "skincare",
+   "skin",
+   "routine",
+   "face"
+  ],
+  "route": "/category/appearance"
+ },
+ {
+  "id": "appearance-21",
+  "category": "appearance",
+  "question": "Can I upload photographs?",
+  "answer": "Yes, optionally. In Progress \u2192 Photos you can add progress photos after giving explicit consent. Photos are private: they are stored on your device and, only if you turn on cloud backup, in private storage that only your account can access. AURA does not analyse your body from photos or give attractiveness scores.",
+  "keywords": [
+   "upload",
+   "photo",
+   "photographs",
+   "pictures",
+   "image"
+  ],
+  "route": "/progress"
+ },
+ {
+  "id": "appearance-22",
+  "category": "appearance",
+  "question": "Can I change my appearance goals?",
+  "answer": "Yes. Go to Profile \u2192 Edit goals & schedule to change your priorities, skin type or hair type, or change which characters inspire your appearance in Discover.",
+  "keywords": [
+   "change",
+   "appearance",
+   "goals"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "fashion-23",
+  "category": "fashion",
+  "question": "How do I generate outfits?",
+  "answer": "Open My Transformation \u2192 Fashion. AURA shows outfits based on the styles of your chosen characters, with budget and premium alternatives for each key piece. If you add clothes to your wardrobe, AURA highlights outfits you can already make.",
+  "keywords": [
+   "outfit",
+   "generate",
+   "fashion",
+   "clothes",
+   "style"
+  ],
+  "route": "/category/fashion"
+ },
+ {
+  "id": "fashion-24",
+  "category": "fashion",
+  "question": "Can I choose a budget?",
+  "answer": "Yes. In Fashion, switch between Budget and Premium to see alternatives for each key piece. You can set your default in Edit goals & schedule.",
+  "keywords": [
+   "budget",
+   "price",
+   "cheap",
+   "affordable",
+   "premium"
+  ],
+  "route": "/category/fashion"
+ },
+ {
+  "id": "fashion-25",
+  "category": "fashion",
+  "question": "Can I save outfits?",
+  "answer": "Yes. Tap the bookmark on any outfit to save it. Saved outfits appear in your Wardrobe.",
+  "keywords": [
+   "save",
+   "outfit",
+   "bookmark"
+  ],
+  "route": "/wardrobe"
+ },
+ {
+  "id": "fashion-26",
+  "category": "fashion",
+  "question": "Can I create a wardrobe?",
+  "answer": "Yes. Open Wardrobe (from Fashion or Profile) and add the clothes you own with a name, type and colour. AURA uses your wardrobe to show which outfits you can already put together.",
+  "keywords": [
+   "wardrobe",
+   "create",
+   "clothes",
+   "closet"
+  ],
+  "route": "/wardrobe"
+ },
+ {
+  "id": "nutrition-27",
+  "category": "nutrition",
+  "question": "How do I get meal recommendations?",
+  "answer": "Open My Transformation \u2192 Nutrition. AURA suggests meals that match your dietary preference and excluded foods, with approximate protein and calories. These are general suggestions, not a medical diet plan.",
+  "keywords": [
+   "meal",
+   "recommendation",
+   "food",
+   "eat",
+   "diet"
+  ],
+  "route": "/category/nutrition"
+ },
+ {
+  "id": "nutrition-28",
+  "category": "nutrition",
+  "question": "Can I exclude certain foods?",
+  "answer": "Yes. In Edit goals & schedule, choose your dietary preference (for example vegetarian or vegan) and the foods to exclude (such as dairy, nuts, gluten, fish, eggs or soy). Meals containing them won't be suggested.",
+  "keywords": [
+   "exclude",
+   "allergy",
+   "allergies",
+   "avoid",
+   "food"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "nutrition-29",
+  "category": "nutrition",
+  "question": "How do I track nutrition?",
+  "answer": "In Nutrition, tap Log a meal to record a meal from suggestions or a custom entry with optional protein and calories, and tap the water counter to log glasses of water. Tracking is optional and kept simple.",
+  "keywords": [
+   "track",
+   "nutrition",
+   "log",
+   "calories",
+   "protein",
+   "water"
+  ],
+  "route": "/category/nutrition"
+ },
+ {
+  "id": "nutrition-30",
+  "category": "nutrition",
+  "question": "Does AURA give calorie targets?",
+  "answer": "For adults who provide height, weight and activity, AURA shows an estimated daily energy range and a protein range. For users under 18, AURA does not set calorie targets and focuses on balanced, regular meals. AURA never recommends very-low-calorie diets.",
+  "keywords": [
+   "calorie",
+   "target",
+   "calories",
+   "macros"
+  ],
+  "route": null
+ },
+ {
+  "id": "nutrition-31",
+  "category": "nutrition",
+  "question": "Can I change my dietary preferences?",
+  "answer": "Yes. Go to Profile \u2192 Edit goals & schedule and update your dietary preference or excluded foods. Meal suggestions update immediately after you save.",
+  "keywords": [
+   "change",
+   "dietary",
+   "preferences",
+   "vegan",
+   "vegetarian"
+  ],
+  "route": "/edit-plan"
+ },
+ {
+  "id": "lifestyle-32",
+  "category": "lifestyle",
+  "question": "How do I create a daily routine?",
+  "answer": "Open My Transformation \u2192 Lifestyle. AURA builds a simple routine around your wake time, training and sleep. Turn habits on or off there and they'll appear in your daily tasks.",
+  "keywords": [
+   "routine",
+   "daily",
+   "schedule",
+   "create"
+  ],
+  "route": "/category/lifestyle"
+ },
+ {
+  "id": "lifestyle-33",
+  "category": "lifestyle",
+  "question": "How do I track habits?",
+  "answer": "Habits you turn on appear on Home and in Lifestyle. Tap a habit to mark it done for today. Habit history is shown in Progress.",
+  "keywords": [
+   "habit",
+   "track",
+   "habits"
+  ],
+  "route": "/category/lifestyle"
+ },
+ {
+  "id": "lifestyle-34",
+  "category": "lifestyle",
+  "question": "How do reminders work?",
+  "answer": "Reminders are optional local notifications on your phone. In Profile \u2192 Reminders, turn on a daily plan reminder and choose the time, and optionally a workout reminder on training days. You can turn them off at any time; AURA does not send promotional notifications.",
+  "keywords": [
+   "reminder",
+   "notification",
+   "notifications",
+   "alert"
+  ],
+  "route": "/notifications"
+ },
+ {
+  "id": "lifestyle-35",
+  "category": "lifestyle",
+  "question": "What happens if I miss a day?",
+  "answer": "Nothing bad. Missed tasks are simply recorded as missed; you can reschedule them. Your streak counts days on which you complete at least one activity, and rest days with nothing planned don't break it. AURA adapts instead of punishing you.",
+  "keywords": [
+   "miss",
+   "day",
+   "streak",
+   "break"
+  ],
+  "route": "/home"
+ },
+ {
+  "id": "progress-36",
+  "category": "progress",
+  "question": "How is transformation progress calculated?",
+  "answer": "Transformation progress is your plan adherence: the share of the activities in your plan that you have actually completed since you activated it, plus the milestones you've reached. It is based only on what you log, never on estimates of your appearance.",
+  "keywords": [
+   "progress",
+   "calculated",
+   "percentage",
+   "how",
+   "transformation"
+  ],
+  "route": "/progress"
+ },
+ {
+  "id": "progress-37",
+  "category": "progress",
+  "question": "Can I compare photographs?",
+  "answer": "Yes. In Progress \u2192 Photos, select two of your progress photos to view them side by side. Photos are only stored with your consent and remain private.",
+  "keywords": [
+   "compare",
+   "photos",
+   "before",
+   "after"
+  ],
+  "route": "/progress"
+ },
+ {
+  "id": "progress-38",
+  "category": "progress",
+  "question": "Can I update measurements?",
+  "answer": "Yes. In Progress \u2192 Measurements, tap Add to record weight, waist or other measurements. All measurements are optional.",
+  "keywords": [
+   "measurements",
+   "weight",
+   "update",
+   "waist"
+  ],
+  "route": "/progress"
+ },
+ {
+  "id": "progress-39",
+  "category": "progress",
+  "question": "How do I view historical progress?",
+  "answer": "Open Progress. Switch between Week, Month and All time to see completed activities, workouts, strength and habits over time.",
+  "keywords": [
+   "history",
+   "historical",
+   "view",
+   "past"
+  ],
+  "route": "/progress"
+ },
+ {
+  "id": "ai-40",
+  "category": "ai",
+  "question": "What can AURA AI do?",
+  "answer": "AURA AI answers questions about your training, appearance, fashion, nutrition, lifestyle and mindset using your plan and progress, and can suggest changes to your plan. Any change it suggests is only applied after you confirm. It is not a doctor and doesn't give medical advice.",
+  "keywords": [
+   "ai",
+   "what",
+   "can",
+   "do",
+   "assistant",
+   "coach"
+  ],
+  "route": "/assistant"
+ },
+ {
+  "id": "ai-41",
+  "category": "ai",
+  "question": "How does AURA remember preferences?",
+  "answer": "AURA uses the information in your profile and plan (goals, characters, schedule, dietary preferences) and your recent conversation. You can see and change all of this in Profile, and clear your conversation history in Privacy & data.",
+  "keywords": [
+   "remember",
+   "memory",
+   "preferences",
+   "data"
+  ],
+  "route": "/privacy"
+ },
+ {
+  "id": "ai-42",
+  "category": "ai",
+  "question": "Can I change an AI recommendation?",
+  "answer": "Yes. AI suggestions are never applied automatically. You can decline them, ask for an alternative, or edit your plan yourself in Edit goals & schedule.",
+  "keywords": [
+   "change",
+   "ai",
+   "recommendation",
+   "decline",
+   "edit"
+  ],
+  "route": null
+ },
+ {
+  "id": "ai-43",
+  "category": "ai",
+  "question": "What happens if AI is unavailable?",
+  "answer": "Your saved plan, daily tasks, workout logging, habits, progress and this help guide all keep working without AI. Only open-ended AI answers pause until the service is back.",
+  "keywords": [
+   "unavailable",
+   "offline",
+   "down",
+   "outage",
+   "no internet"
+  ],
+  "route": null
+ },
+ {
+  "id": "ai-44",
+  "category": "ai",
+  "question": "What is the difference between AURA Guide and AURA AI?",
+  "answer": "They're the same assistant button. AURA Guide answers questions about using the app and can take you to the right screen. When you ask about your training, style, food or mindset, the assistant answers as your coach using your plan.",
+  "keywords": [
+   "guide",
+   "difference",
+   "assistant"
+  ],
+  "route": "/assistant"
+ },
+ {
+  "id": "account-45",
+  "category": "account",
+  "question": "How do I change my profile?",
+  "answer": "Open Profile and tap your name to edit your display name and avatar. Goals and preferences are in Profile \u2192 Edit goals & schedule.",
+  "keywords": [
+   "profile",
+   "change",
+   "name",
+   "edit"
+  ],
+  "route": "/profile"
+ },
+ {
+  "id": "account-46",
+  "category": "account",
+  "question": "How do subscriptions work?",
+  "answer": "AURA is free to use with a basic plan, one character inspiration, workout and habit tracking, and limited AI messages. Premium adds up to five inspirations, advanced plans, expanded AI coaching, advanced analytics and more Future Self looks, billed monthly or annually through the App Store or Google Play. You're only charged after you confirm the purchase in the store's own payment sheet.",
+  "keywords": [
+   "subscription",
+   "subscriptions",
+   "premium",
+   "price",
+   "pay",
+   "how"
+  ],
+  "route": "/premium"
+ },
+ {
+  "id": "account-47",
+  "category": "account",
+  "question": "How do I cancel a subscription?",
+  "answer": "Subscriptions are managed by Apple or Google. On iPhone: Settings \u2192 your name \u2192 Subscriptions \u2192 AURA \u2192 Cancel. On Android: Google Play \u2192 Profile \u2192 Payments & subscriptions \u2192 Subscriptions \u2192 AURA \u2192 Cancel. You keep Premium until the end of the paid period. Deleting the app does not cancel the subscription.",
+  "keywords": [
+   "cancel",
+   "subscription",
+   "stop",
+   "unsubscribe"
+  ],
+  "route": "/premium"
+ },
+ {
+  "id": "account-48",
+  "category": "account",
+  "question": "How do I restore purchases?",
+  "answer": "Go to Profile \u2192 Premium and tap Restore purchases, signed in with the same App Store or Google Play account you used to subscribe. Premium is re-validated securely on our server.",
+  "keywords": [
+   "restore",
+   "purchases",
+   "purchase",
+   "reinstall"
+  ],
+  "route": "/premium"
+ },
+ {
+  "id": "account-49",
+  "category": "account",
+  "question": "How do I delete my account?",
+  "answer": "Go to Profile \u2192 Privacy & data \u2192 Delete account and confirm. This permanently deletes your profile, plan, logs, conversations and photos. If you have a subscription, cancel it in your app store too.",
+  "keywords": [
+   "delete",
+   "account",
+   "remove",
+   "erase"
+  ],
+  "route": "/privacy"
+ },
+ {
+  "id": "account-50",
+  "category": "account",
+  "question": "How do I manage my privacy?",
+  "answer": "Profile \u2192 Privacy & data lets you manage consents (photos, AI personalisation, cloud backup), export a copy of your data, clear AI conversation history and delete your account.",
+  "keywords": [
+   "privacy",
+   "manage",
+   "consent",
+   "data"
+  ],
+  "route": "/privacy"
+ },
+ {
+  "id": "account-51",
+  "category": "account",
+  "question": "How do I export my data?",
+  "answer": "Go to Profile \u2192 Privacy & data \u2192 Export my data. AURA creates a file containing your profile, plan and logs that you can save or share.",
+  "keywords": [
+   "export",
+   "download",
+   "data",
+   "copy"
+  ],
+  "route": "/privacy"
+ },
+ {
+  "id": "account-52",
+  "category": "account",
+  "question": "Is AURA suitable for under-18s?",
+  "answer": "AURA is for users aged 13 and over. For users under 18, AURA uses age-appropriate settings: no calorie targets, no maximal strength testing and gentler progression, and image features remain off unless enabled with consent.",
+  "keywords": [
+   "age",
+   "under 18",
+   "teen",
+   "child",
+   "young"
+  ],
+  "route": null
+ }
+]

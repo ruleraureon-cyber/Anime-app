@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "AURA",
+    "slug": "aura",
+    "scheme": "aura",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#07050F",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.aura.transform",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "AURA lets you add optional, private progress photos. Photos are only used if you choose to add them.",
+        "NSCameraUsageDescription": "AURA lets you take optional, private progress photos.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "app.aura.transform",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#07050F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["android.permission.POST_NOTIFICATIONS"],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-secure-store",
+      "expo-font",
+      ["expo-notifications", { "color": "#8B5CF6" }],
+      ["expo-image-picker", { "photosPermission": "AURA lets you add optional, private progress photos.", "cameraPermission": "AURA lets you take optional, private progress photos." }],
+      ["expo-system-ui"]
+    ],
+    "experiments": { "typedRoutes": false },
+    "extra": { "router": {} }
+  }
+}

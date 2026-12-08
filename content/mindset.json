@@ -1,0 +1,150 @@
+[
+ {
+  "id": "daily-quest",
+  "name": "Daily quest",
+  "minutes": 5,
+  "description": "Pick three small, non-negotiable actions for today and tick them off.",
+  "steps": [
+   "Choose three actions you can finish today.",
+   "Write them down.",
+   "Tick each one off as you finish."
+  ]
+ },
+ {
+  "id": "evening-review",
+  "name": "Evening review",
+  "minutes": 5,
+  "description": "A short reflection on what went well and what to improve tomorrow.",
+  "steps": [
+   "What went well today?",
+   "What would you do differently?",
+   "What's one priority for tomorrow?"
+  ]
+ },
+ {
+  "id": "space-reset",
+  "name": "Ten-minute space reset",
+  "minutes": 10,
+  "description": "Tidy your immediate space to reset your mind.",
+  "steps": [
+   "Set a 10-minute timer.",
+   "Clear surfaces and put things away.",
+   "Stop when the timer ends."
+  ]
+ },
+ {
+  "id": "composure-breathing",
+  "name": "Composure breathing",
+  "minutes": 3,
+  "description": "Slow breathing to stay calm under pressure.",
+  "steps": [
+   "Breathe in through your nose for 4 seconds.",
+   "Breathe out slowly for 6 seconds.",
+   "Repeat for 3 minutes."
+  ]
+ },
+ {
+  "id": "box-breathing",
+  "name": "Box breathing",
+  "minutes": 4,
+  "description": "Four-part breathing to focus your attention.",
+  "steps": [
+   "Inhale for 4.",
+   "Hold for 4.",
+   "Exhale for 4.",
+   "Hold for 4. Repeat."
+  ]
+ },
+ {
+  "id": "control-circle",
+  "name": "Circle of control",
+  "minutes": 5,
+  "description": "Separate what you can control from what you can't.",
+  "steps": [
+   "List what's worrying you.",
+   "Mark what you can control.",
+   "Choose one action on a controllable item."
+  ]
+ },
+ {
+  "id": "competence-confidence",
+  "name": "Competence log",
+  "minutes": 3,
+  "description": "Build confidence by recording evidence of progress.",
+  "steps": [
+   "Write one thing you did better this week than last week."
+  ]
+ },
+ {
+  "id": "teach-one",
+  "name": "Teach one thing",
+  "minutes": 10,
+  "description": "Share something you learned to deepen your own understanding.",
+  "steps": [
+   "Pick one thing you learned this week.",
+   "Explain it to a friend or write it in a short note."
+  ]
+ },
+ {
+  "id": "promise-keeping",
+  "name": "Keep one small promise",
+  "minutes": 2,
+  "description": "Make one tiny promise to yourself and keep it.",
+  "steps": [
+   "Make a promise small enough to keep today.",
+   "Keep it, then record it."
+  ]
+ },
+ {
+  "id": "weekly-plan",
+  "name": "Weekly plan",
+  "minutes": 15,
+  "description": "Plan your week: training, priorities, time and budget.",
+  "steps": [
+   "Review last week.",
+   "Schedule training sessions.",
+   "Choose your top three priorities."
+  ]
+ },
+ {
+  "id": "boundaries",
+  "name": "Gentle boundaries",
+  "minutes": 5,
+  "description": "Decide where you need to say no to protect your priorities.",
+  "steps": [
+   "Name one thing draining your time.",
+   "Write how you'll kindly say no."
+  ]
+ },
+ {
+  "id": "deep-work",
+  "name": "Deep-work block",
+  "minutes": 45,
+  "description": "Focused, distraction-free study or work session.",
+  "steps": [
+   "Put your phone in another room.",
+   "Set a single goal for the block.",
+   "Work for 45 minutes, then take a break."
+  ]
+ },
+ {
+  "id": "journaling",
+  "name": "Feelings journal",
+  "minutes": 5,
+  "description": "Name and write down what you felt today.",
+  "steps": [
+   "Write three feelings you had today.",
+   "Note what caused each one."
+  ]
+ },
+ {
+  "id": "one-goal",
+  "name": "One big goal",
+  "minutes": 5,
+  "description": "Reconnect with your single most important goal.",
+  "steps": [
+   "Write your one big goal.",
+   "Write today's smallest step towards it."
+  ]
+ }
+]

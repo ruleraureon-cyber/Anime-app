@@ -1,0 +1,953 @@
+[
+ {
+  "id": "incline-push-up",
+  "name": "Incline push-up",
+  "pattern": "push",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "chest",
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Place hands on a sturdy bench, table or wall, slightly wider than shoulders.",
+   "Walk feet back until your body forms a straight line.",
+   "Lower your chest towards the edge with control.",
+   "Press back up until arms are straight."
+  ],
+  "cues": [
+   "Keep hips in line with shoulders.",
+   "Elbows about 45 degrees from your body, not flared."
+  ],
+  "regression": null,
+  "progression": "push-up",
+  "weighted": false
+ },
+ {
+  "id": "push-up",
+  "name": "Push-up",
+  "pattern": "push",
+  "equipment": [],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "chest",
+   "triceps",
+   "shoulders",
+   "core"
+  ],
+  "steps": [
+   "Start in a high plank, hands under shoulders.",
+   "Brace your core and squeeze your glutes.",
+   "Lower until your chest is just above the floor.",
+   "Press the floor away to return to the top."
+  ],
+  "cues": [
+   "Body moves as one straight line.",
+   "Stop the set when form breaks."
+  ],
+  "regression": "incline-push-up",
+  "progression": "decline-push-up",
+  "weighted": false
+ },
+ {
+  "id": "decline-push-up",
+  "name": "Decline push-up",
+  "pattern": "push",
+  "equipment": [],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "upper chest",
+   "shoulders",
+   "triceps"
+  ],
+  "steps": [
+   "Place feet on a bench or step behind you.",
+   "Hands on the floor under shoulders.",
+   "Lower chest towards the floor with control.",
+   "Press back up."
+  ],
+  "cues": [
+   "Keep core braced so your lower back doesn't sag."
+  ],
+  "regression": "push-up",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "pike-push-up",
+  "name": "Pike push-up",
+  "pattern": "push",
+  "equipment": [],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "steps": [
+   "Start in a downward-dog position with hips high.",
+   "Bend elbows to lower the top of your head towards the floor between your hands.",
+   "Press back up."
+  ],
+  "cues": [
+   "Move slowly; keep weight on hands, not your neck."
+  ],
+  "regression": "push-up",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "bench-dips",
+  "name": "Bench dip",
+  "pattern": "push",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "triceps"
+  ],
+  "steps": [
+   "Sit on the edge of a sturdy bench, hands beside hips.",
+   "Slide forward and bend elbows to about 90 degrees.",
+   "Press back up."
+  ],
+  "cues": [
+   "Keep shoulders down and away from ears.",
+   "Stop if you feel shoulder pain."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "db-bench-press",
+  "name": "Dumbbell bench press",
+  "pattern": "push",
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "chest",
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie on a bench with a dumbbell in each hand at chest level.",
+   "Press the weights up until arms are straight.",
+   "Lower slowly back to chest level."
+  ],
+  "cues": [
+   "Feet flat, shoulder blades pulled back.",
+   "Choose a weight you can control for every rep."
+  ],
+  "regression": "push-up",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "barbell-bench-press",
+  "name": "Barbell bench press",
+  "pattern": "push",
+  "equipment": [
+   "barbell",
+   "bench",
+   "rack"
+  ],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "chest",
+   "triceps",
+   "shoulders"
+  ],
+  "steps": [
+   "Lie under the bar with eyes beneath it, grip slightly wider than shoulders.",
+   "Unrack, lower the bar to mid-chest with control.",
+   "Press back up over your shoulders."
+  ],
+  "cues": [
+   "Always use safety arms or a spotter.",
+   "Keep wrists stacked over elbows."
+  ],
+  "regression": "db-bench-press",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "db-shoulder-press",
+  "name": "Dumbbell shoulder press",
+  "pattern": "push",
+  "equipment": [
+   "dumbbells"
+  ],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "shoulders",
+   "triceps"
+  ],
+  "steps": [
+   "Hold dumbbells at shoulder height, palms forward.",
+   "Press overhead until arms are straight.",
+   "Lower back to shoulders with control."
+  ],
+  "cues": [
+   "Brace core; avoid arching your lower back."
+  ],
+  "regression": "pike-push-up",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "doorframe-row",
+  "name": "Towel or doorframe row",
+  "pattern": "pull",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "back",
+   "biceps"
+  ],
+  "steps": [
+   "Hold a sturdy doorframe (or a towel looped round a secure post) with both hands.",
+   "Lean back with arms straight and feet close to the base.",
+   "Pull your chest towards your hands, squeezing shoulder blades.",
+   "Lower back with control."
+  ],
+  "cues": [
+   "Only use a fixed, secure anchor.",
+   "Keep body straight."
+  ],
+  "regression": null,
+  "progression": "inverted-row",
+  "weighted": false
+ },
+ {
+  "id": "inverted-row",
+  "name": "Inverted row",
+  "pattern": "pull",
+  "equipment": [
+   "bar"
+  ],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "back",
+   "biceps"
+  ],
+  "steps": [
+   "Lie under a secure bar or sturdy table edge set at waist height.",
+   "Grip it and hang with body straight, heels on the floor.",
+   "Pull chest to the bar.",
+   "Lower slowly."
+  ],
+  "cues": [
+   "Check the anchor is secure before every set."
+  ],
+  "regression": "doorframe-row",
+  "progression": "pull-up",
+  "weighted": false
+ },
+ {
+  "id": "pull-up",
+  "name": "Pull-up",
+  "pattern": "pull",
+  "equipment": [
+   "pullup-bar"
+  ],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "lats",
+   "biceps",
+   "grip"
+  ],
+  "steps": [
+   "Hang from a bar with hands slightly wider than shoulders.",
+   "Pull until your chin passes the bar.",
+   "Lower all the way down with control."
+  ],
+  "cues": [
+   "No swinging; use bands or negatives if you can't yet do full reps."
+  ],
+  "regression": "inverted-row",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "band-row",
+  "name": "Resistance band row",
+  "pattern": "pull",
+  "equipment": [
+   "band"
+  ],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "back",
+   "biceps"
+  ],
+  "steps": [
+   "Anchor a band at chest height.",
+   "Step back to create tension and pull handles to your ribs.",
+   "Return slowly."
+  ],
+  "cues": [
+   "Squeeze shoulder blades together at the end of each rep."
+  ],
+  "regression": null,
+  "progression": "db-row",
+  "weighted": false
+ },
+ {
+  "id": "db-row",
+  "name": "One-arm dumbbell row",
+  "pattern": "pull",
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "back",
+   "biceps"
+  ],
+  "steps": [
+   "Place one hand and knee on a bench, back flat.",
+   "Pull the dumbbell towards your hip.",
+   "Lower with control; switch sides."
+  ],
+  "cues": [
+   "Keep your back flat and neck neutral."
+  ],
+  "regression": "band-row",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "lat-pulldown",
+  "name": "Lat pulldown",
+  "pattern": "pull",
+  "equipment": [
+   "machine"
+  ],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "lats",
+   "biceps"
+  ],
+  "steps": [
+   "Sit at the machine and grip the bar wider than shoulders.",
+   "Pull the bar to your upper chest.",
+   "Return slowly to the top."
+  ],
+  "cues": [
+   "Don't lean far back; avoid pulling behind your neck."
+  ],
+  "regression": null,
+  "progression": "pull-up",
+  "weighted": true
+ },
+ {
+  "id": "bodyweight-squat",
+  "name": "Bodyweight squat",
+  "pattern": "legs",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "quads",
+   "glutes"
+  ],
+  "steps": [
+   "Stand with feet shoulder-width apart.",
+   "Sit hips back and down while keeping chest up.",
+   "Go as low as comfortable with heels down.",
+   "Stand back up."
+  ],
+  "cues": [
+   "Knees track over toes.",
+   "Keep heels on the floor."
+  ],
+  "regression": null,
+  "progression": "split-squat",
+  "weighted": false
+ },
+ {
+  "id": "split-squat",
+  "name": "Split squat",
+  "pattern": "legs",
+  "equipment": [],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "quads",
+   "glutes"
+  ],
+  "steps": [
+   "Take a long stride, back heel lifted.",
+   "Lower your back knee towards the floor.",
+   "Push through the front foot to return; switch sides."
+  ],
+  "cues": [
+   "Hold a wall for balance if needed."
+  ],
+  "regression": "bodyweight-squat",
+  "progression": "bulgarian-split-squat",
+  "weighted": false
+ },
+ {
+  "id": "bulgarian-split-squat",
+  "name": "Bulgarian split squat",
+  "pattern": "legs",
+  "equipment": [
+   "bench"
+  ],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "quads",
+   "glutes"
+  ],
+  "steps": [
+   "Rest your back foot on a bench behind you.",
+   "Lower until your front thigh is about parallel to the floor.",
+   "Drive back up; switch sides."
+  ],
+  "cues": [
+   "Keep front knee in line with toes."
+  ],
+  "regression": "split-squat",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "glute-bridge",
+  "name": "Glute bridge",
+  "pattern": "legs",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "glutes",
+   "hamstrings"
+  ],
+  "steps": [
+   "Lie on your back, knees bent, feet flat.",
+   "Squeeze glutes and lift hips until body is straight from knees to shoulders.",
+   "Lower slowly."
+  ],
+  "cues": [
+   "Don't over-arch your lower back."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "goblet-squat",
+  "name": "Goblet squat",
+  "pattern": "legs",
+  "equipment": [
+   "dumbbells"
+  ],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "quads",
+   "glutes",
+   "core"
+  ],
+  "steps": [
+   "Hold a dumbbell vertically at your chest.",
+   "Squat down keeping elbows inside knees.",
+   "Stand back up."
+  ],
+  "cues": [
+   "Chest up, heels down."
+  ],
+  "regression": "bodyweight-squat",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "romanian-deadlift",
+  "name": "Dumbbell Romanian deadlift",
+  "pattern": "legs",
+  "equipment": [
+   "dumbbells"
+  ],
+  "level": 2,
+  "metric": "reps",
+  "muscles": [
+   "hamstrings",
+   "glutes",
+   "back"
+  ],
+  "steps": [
+   "Hold dumbbells in front of your thighs.",
+   "Push hips back with a slight knee bend, sliding weights down your legs.",
+   "Stop when you feel a hamstring stretch, then stand tall."
+  ],
+  "cues": [
+   "Keep a flat back throughout."
+  ],
+  "regression": "glute-bridge",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "barbell-squat",
+  "name": "Barbell back squat",
+  "pattern": "legs",
+  "equipment": [
+   "barbell",
+   "rack"
+  ],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "quads",
+   "glutes",
+   "core"
+  ],
+  "steps": [
+   "Set the bar on your upper back in a rack.",
+   "Unrack, stand with feet shoulder-width.",
+   "Squat to a depth you can control.",
+   "Drive up through your whole foot."
+  ],
+  "cues": [
+   "Use safety pins set just below your bottom position.",
+   "Learn the movement with a coach if you are new."
+  ],
+  "regression": "goblet-squat",
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "leg-press",
+  "name": "Leg press",
+  "pattern": "legs",
+  "equipment": [
+   "machine"
+  ],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "quads",
+   "glutes"
+  ],
+  "steps": [
+   "Sit in the machine, feet shoulder-width on the platform.",
+   "Lower the platform until knees are about 90 degrees.",
+   "Press back without locking knees."
+  ],
+  "cues": [
+   "Keep your lower back against the pad."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": true
+ },
+ {
+  "id": "calf-raise",
+  "name": "Calf raise",
+  "pattern": "legs",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "calves"
+  ],
+  "steps": [
+   "Stand on the edge of a step holding support.",
+   "Rise up onto your toes.",
+   "Lower your heels slowly below the step."
+  ],
+  "cues": [
+   "Control the lowering phase."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "plank",
+  "name": "Plank",
+  "pattern": "core",
+  "equipment": [],
+  "level": 1,
+  "metric": "seconds",
+  "muscles": [
+   "core"
+  ],
+  "steps": [
+   "Rest on forearms and toes, elbows under shoulders.",
+   "Hold a straight line from head to heels."
+  ],
+  "cues": [
+   "Breathe steadily; stop when hips sag."
+  ],
+  "regression": null,
+  "progression": "side-plank",
+  "weighted": false
+ },
+ {
+  "id": "side-plank",
+  "name": "Side plank",
+  "pattern": "core",
+  "equipment": [],
+  "level": 2,
+  "metric": "seconds",
+  "muscles": [
+   "obliques",
+   "core"
+  ],
+  "steps": [
+   "Lie on your side, forearm under shoulder.",
+   "Lift hips to form a straight line. Switch sides."
+  ],
+  "cues": [
+   "Drop to knees to make it easier."
+  ],
+  "regression": "plank",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "pattern": "core",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "core"
+  ],
+  "steps": [
+   "Lie on your back, arms up, knees bent at 90 degrees.",
+   "Lower opposite arm and leg slowly while pressing your lower back into the floor.",
+   "Return and switch sides."
+  ],
+  "cues": [
+   "Move slowly; keep lower back flat."
+  ],
+  "regression": null,
+  "progression": "hollow-hold",
+  "weighted": false
+ },
+ {
+  "id": "hollow-hold",
+  "name": "Hollow hold",
+  "pattern": "core",
+  "equipment": [],
+  "level": 3,
+  "metric": "seconds",
+  "muscles": [
+   "core"
+  ],
+  "steps": [
+   "Lie on your back, press lower back into the floor.",
+   "Lift shoulders and legs slightly off the floor and hold."
+  ],
+  "cues": [
+   "Bend knees if your lower back lifts."
+  ],
+  "regression": "dead-bug",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "sit-up",
+  "name": "Sit-up",
+  "pattern": "core",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "abs"
+  ],
+  "steps": [
+   "Lie on your back, knees bent, feet anchored or flat.",
+   "Curl up until your chest approaches your knees.",
+   "Lower with control."
+  ],
+  "cues": [
+   "Don't pull on your neck."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "hanging-knee-raise",
+  "name": "Hanging knee raise",
+  "pattern": "core",
+  "equipment": [
+   "pullup-bar"
+  ],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "abs",
+   "grip"
+  ],
+  "steps": [
+   "Hang from a bar.",
+   "Raise knees towards your chest without swinging.",
+   "Lower slowly."
+  ],
+  "cues": [
+   "Control the movement; avoid momentum."
+  ],
+  "regression": "dead-bug",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "brisk-walk",
+  "name": "Brisk walk",
+  "pattern": "cardio",
+  "equipment": [],
+  "level": 1,
+  "metric": "seconds",
+  "muscles": [
+   "cardio"
+  ],
+  "steps": [
+   "Walk at a pace where talking is possible but slightly effortful."
+  ],
+  "cues": [
+   "Wear supportive shoes; stay hydrated."
+  ],
+  "regression": null,
+  "progression": "easy-run",
+  "weighted": false
+ },
+ {
+  "id": "easy-run",
+  "name": "Easy run",
+  "pattern": "cardio",
+  "equipment": [],
+  "level": 2,
+  "metric": "seconds",
+  "muscles": [
+   "cardio",
+   "legs"
+  ],
+  "steps": [
+   "Run at a conversational pace.",
+   "Walk breaks are fine."
+  ],
+  "cues": [
+   "Build distance gradually: roughly 10% per week at most."
+  ],
+  "regression": "brisk-walk",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "jumping-jacks",
+  "name": "Jumping jacks",
+  "pattern": "cardio",
+  "equipment": [],
+  "level": 1,
+  "metric": "seconds",
+  "muscles": [
+   "cardio"
+  ],
+  "steps": [
+   "Jump feet out while raising arms, then return."
+  ],
+  "cues": [
+   "Land softly; step side-to-side for a low-impact version."
+  ],
+  "regression": null,
+  "progression": "burpee",
+  "weighted": false
+ },
+ {
+  "id": "burpee",
+  "name": "Burpee",
+  "pattern": "cardio",
+  "equipment": [],
+  "level": 3,
+  "metric": "reps",
+  "muscles": [
+   "full body",
+   "cardio"
+  ],
+  "steps": [
+   "Squat down, place hands on the floor.",
+   "Step or jump feet back into a plank.",
+   "Return feet to hands and stand or jump up."
+  ],
+  "cues": [
+   "Step instead of jumping to reduce impact."
+  ],
+  "regression": "jumping-jacks",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "shadow-boxing",
+  "name": "Shadow boxing",
+  "pattern": "cardio",
+  "equipment": [],
+  "level": 1,
+  "metric": "seconds",
+  "muscles": [
+   "cardio",
+   "shoulders"
+  ],
+  "steps": [
+   "Stand in a guard stance and throw light punch combinations while moving your feet."
+  ],
+  "cues": [
+   "Stay relaxed; don't fully lock elbows."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "skipping",
+  "name": "Skipping rope",
+  "pattern": "cardio",
+  "equipment": [
+   "rope"
+  ],
+  "level": 2,
+  "metric": "seconds",
+  "muscles": [
+   "cardio",
+   "calves"
+  ],
+  "steps": [
+   "Turn the rope with wrists, small hops on the balls of your feet."
+  ],
+  "cues": [
+   "Start with short intervals."
+  ],
+  "regression": "jumping-jacks",
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "worlds-greatest-stretch",
+  "name": "World's greatest stretch",
+  "pattern": "mobility",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "hips",
+   "thoracic spine"
+  ],
+  "steps": [
+   "Step into a lunge, place both hands inside the front foot.",
+   "Rotate the inside arm up towards the ceiling.",
+   "Return and switch sides."
+  ],
+  "cues": [
+   "Move gently within a comfortable range."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "cat-cow",
+  "name": "Cat-cow",
+  "pattern": "mobility",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "spine"
+  ],
+  "steps": [
+   "On hands and knees, alternate rounding and arching your back slowly with your breath."
+  ],
+  "cues": [
+   "Pain-free range only."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "hip-flexor-stretch",
+  "name": "Kneeling hip flexor stretch",
+  "pattern": "mobility",
+  "equipment": [],
+  "level": 1,
+  "metric": "seconds",
+  "muscles": [
+   "hip flexors"
+  ],
+  "steps": [
+   "Kneel on one knee, other foot in front.",
+   "Tuck pelvis and shift forward gently. Switch sides."
+  ],
+  "cues": [
+   "Gentle stretch, never sharp pain."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "thoracic-opener",
+  "name": "Thread the needle",
+  "pattern": "mobility",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "upper back"
+  ],
+  "steps": [
+   "On hands and knees, slide one arm under your body, then open it to the ceiling. Switch sides."
+  ],
+  "cues": [
+   "Breathe slowly."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ },
+ {
+  "id": "wall-angel",
+  "name": "Wall angel",
+  "pattern": "mobility",
+  "equipment": [],
+  "level": 1,
+  "metric": "reps",
+  "muscles": [
+   "shoulders",
+   "posture"
+  ],
+  "steps": [
+   "Stand with back against a wall, arms in a goalpost shape.",
+   "Slide arms up and down while keeping contact with the wall."
+  ],
+  "cues": [
+   "Great for posture; only go as high as comfortable."
+  ],
+  "regression": null,
+  "progression": null,
+  "weighted": false
+ }
+]

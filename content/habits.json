@@ -1,0 +1,104 @@
+[
+ {
+  "id": "daily-quest",
+  "name": "Complete your daily quest",
+  "category": "mindset",
+  "icon": "flash"
+ },
+ {
+  "id": "sleep-8h",
+  "name": "In bed for 8 hours",
+  "category": "lifestyle",
+  "icon": "moon"
+ },
+ {
+  "id": "space-reset",
+  "name": "10-minute space reset",
+  "category": "lifestyle",
+  "icon": "sparkles"
+ },
+ {
+  "id": "skincare-am",
+  "name": "Morning skincare",
+  "category": "appearance",
+  "icon": "sunny"
+ },
+ {
+  "id": "skincare-pm",
+  "name": "Evening skincare",
+  "category": "appearance",
+  "icon": "moon"
+ },
+ {
+  "id": "mobility-10",
+  "name": "10 minutes of mobility",
+  "category": "physique",
+  "icon": "body"
+ },
+ {
+  "id": "protein-target",
+  "name": "Protein with every meal",
+  "category": "nutrition",
+  "icon": "nutrition"
+ },
+ {
+  "id": "hydration",
+  "name": "Drink water regularly",
+  "category": "nutrition",
+  "icon": "water"
+ },
+ {
+  "id": "posture-check",
+  "name": "Posture check-ins",
+  "category": "appearance",
+  "icon": "accessibility"
+ },
+ {
+  "id": "weekly-plan",
+  "name": "Plan your week",
+  "category": "lifestyle",
+  "icon": "calendar"
+ },
+ {
+  "id": "haircare-weekly",
+  "name": "Weekly hair care",
+  "category": "appearance",
+  "icon": "cut"
+ },
+ {
+  "id": "deep-work",
+  "name": "Deep-work block",
+  "category": "lifestyle",
+  "icon": "book"
+ },
+ {
+  "id": "reading-20",
+  "name": "Read for 20 minutes",
+  "category": "lifestyle",
+  "icon": "library"
+ },
+ {
+  "id": "journaling",
+  "name": "Feelings journal",
+  "category": "mindset",
+  "icon": "create"
+ },
+ {
+  "id": "box-breathing",
+  "name": "Box breathing",
+  "category": "mindset",
+  "icon": "leaf"
+ },
+ {
+  "id": "budget-meal",
+  "name": "Cook a budget meal",
+  "category": "nutrition",
+  "icon": "restaurant"
+ },
+ {
+  "id": "walk-7k",
+  "name": "Daily walk",
+  "category": "physique",
+  "icon": "walk"
+ }
+]

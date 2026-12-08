@@ -1,0 +1,203 @@
+[
+ {
+  "id": "textured-crop",
+  "name": "Textured crop",
+  "maintenance": "low",
+  "suits": [
+   "straight",
+   "wavy"
+  ],
+  "description": "Short sides with a textured top and a light natural fringe.",
+  "ask": "Ask for a skin or short fade on the sides (grade 1\u20132), about 3\u20135 cm left on top, point-cut for texture, fringe left slightly longer.",
+  "styling": [
+   "Towel-dry hair until damp.",
+   "Work in a pea-sized amount of matte clay.",
+   "Push forward and twist small sections for texture."
+  ],
+  "trimEveryWeeks": 3
+ },
+ {
+  "id": "undercut-centre-part",
+  "name": "Undercut with centre part",
+  "maintenance": "medium",
+  "suits": [
+   "straight",
+   "wavy"
+  ],
+  "description": "Clean disconnected undercut with longer hair on top parted in the centre.",
+  "ask": "Ask for a disconnected undercut (grade 1\u20132), 8\u201312 cm on top, left long enough to part in the middle.",
+  "styling": [
+   "Blow-dry with a centre part.",
+   "Use a light cream for control.",
+   "Tuck strands behind the curve of the part."
+  ],
+  "trimEveryWeeks": 3
+ },
+ {
+  "id": "messy-crop",
+  "name": "Messy short crop",
+  "maintenance": "low",
+  "suits": [
+   "straight",
+   "wavy",
+   "curly"
+  ],
+  "description": "Short all over with natural, slightly messy texture.",
+  "ask": "Ask for scissor-cut short all over, about 3\u20134 cm on top and 2 cm on the sides, textured.",
+  "styling": [
+   "Apply sea-salt spray to damp hair.",
+   "Rough-dry with your fingers."
+  ],
+  "trimEveryWeeks": 4
+ },
+ {
+  "id": "buzz-cut",
+  "name": "Buzz cut",
+  "maintenance": "very low",
+  "suits": [
+   "straight",
+   "wavy",
+   "curly",
+   "coily"
+  ],
+  "description": "Uniform short clipper cut, or a clean shave.",
+  "ask": "Ask for a grade 1\u20133 all over, with a tidy neckline.",
+  "styling": [
+   "No styling needed.",
+   "Use SPF on your scalp when outdoors."
+  ],
+  "trimEveryWeeks": 2
+ },
+ {
+  "id": "textured-volume",
+  "name": "Textured volume",
+  "maintenance": "medium",
+  "suits": [
+   "straight",
+   "wavy"
+  ],
+  "description": "Short to medium sides with lifted, spiky volume on top.",
+  "ask": "Ask for a mid taper on the sides and 6\u20138 cm on top, heavily textured for lift.",
+  "styling": [
+   "Blow-dry upwards.",
+   "Apply a strong-hold paste and pinch into pieces."
+  ],
+  "trimEveryWeeks": 4
+ },
+ {
+  "id": "side-swept",
+  "name": "Neat side-swept fringe",
+  "maintenance": "medium",
+  "suits": [
+   "straight",
+   "wavy"
+  ],
+  "description": "Tidy, classic cut with a fringe swept to one side.",
+  "ask": "Ask for a classic scissor cut with tapered sides and a longer fringe that sweeps to one side.",
+  "styling": [
+   "Blow-dry the fringe to the side with a brush.",
+   "Finish with a light cream."
+  ],
+  "trimEveryWeeks": 4
+ },
+ {
+  "id": "voluminous-mop",
+  "name": "Voluminous natural mop",
+  "maintenance": "medium",
+  "suits": [
+   "wavy",
+   "curly"
+  ],
+  "description": "Full, natural volume all over with a relaxed shape.",
+  "ask": "Ask to keep length (8\u201312 cm) and remove bulk so the shape sits naturally.",
+  "styling": [
+   "Use a curl cream or light mousse on damp hair.",
+   "Diffuse or air-dry without touching."
+  ],
+  "trimEveryWeeks": 6
+ },
+ {
+  "id": "sleek-bob",
+  "name": "Sleek chin-length bob",
+  "maintenance": "low",
+  "suits": [
+   "straight",
+   "wavy"
+  ],
+  "description": "Clean, blunt bob at chin length.",
+  "ask": "Ask for a blunt chin-length bob with minimal layering.",
+  "styling": [
+   "Blow-dry with a round brush.",
+   "Finish with a drop of hair oil."
+  ],
+  "trimEveryWeeks": 6
+ },
+ {
+  "id": "high-ponytail",
+  "name": "High practical ponytail",
+  "maintenance": "low",
+  "suits": [
+   "straight",
+   "wavy",
+   "curly",
+   "coily"
+  ],
+  "description": "Secure high ponytail that stays put during training.",
+  "ask": "Ask for long layers that are all long enough to reach a high ponytail.",
+  "styling": [
+   "Brush hair back and secure high with a soft tie.",
+   "Wrap a strand round the band to hide it."
+  ],
+  "trimEveryWeeks": 10
+ },
+ {
+  "id": "long-layers",
+  "name": "Long layers with volume",
+  "maintenance": "medium",
+  "suits": [
+   "straight",
+   "wavy",
+   "curly"
+  ],
+  "description": "Long hair with face-framing layers for movement.",
+  "ask": "Ask for long layers starting at the chin with face-framing pieces.",
+  "styling": [
+   "Blow-dry with a round brush for volume.",
+   "Use heat protectant first."
+  ],
+  "trimEveryWeeks": 10
+ },
+ {
+  "id": "sleek-long",
+  "name": "Sleek long hair",
+  "maintenance": "medium",
+  "suits": [
+   "straight",
+   "wavy"
+  ],
+  "description": "Long, smooth hair, optionally with a hairband or half-up style.",
+  "ask": "Ask for a long, one-length cut with a light dusting of the ends.",
+  "styling": [
+   "Use a smoothing serum on damp hair.",
+   "Add a hairband or half-up tie for an elegant finish."
+  ],
+  "trimEveryWeeks": 10
+ },
+ {
+  "id": "braided-updo",
+  "name": "Braided updo",
+  "maintenance": "medium",
+  "suits": [
+   "straight",
+   "wavy",
+   "curly"
+  ],
+  "description": "Two braids pinned up into an elegant crown.",
+  "ask": "Keep length past the shoulders; ask for minimal layers so braids stay neat.",
+  "styling": [
+   "Make two side braids.",
+   "Cross them over the back of the head and pin."
+  ],
+  "trimEveryWeeks": 10
+ }
+]

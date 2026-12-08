@@ -1,0 +1,13 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "resolveJsonModule": true,
+    "types": ["jest", "node"],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@content/*": ["../../content/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", "../../content/*.json", "expo-env.d.ts"]
+}

@@ -1,0 +1,305 @@
+[
+ {
+  "id": "overnight-oats",
+  "name": "Protein overnight oats",
+  "slot": "breakfast",
+  "diets": [
+   "omnivore",
+   "vegetarian"
+  ],
+  "contains": [
+   "dairy",
+   "gluten"
+  ],
+  "protein": 30,
+  "kcal": 450,
+  "ingredients": [
+   "Oats",
+   "Greek yoghurt",
+   "Milk",
+   "Berries",
+   "Chia seeds"
+  ],
+  "prep": "Mix everything in a jar and refrigerate overnight."
+ },
+ {
+  "id": "tofu-scramble",
+  "name": "Tofu scramble on toast",
+  "slot": "breakfast",
+  "diets": [
+   "omnivore",
+   "vegetarian",
+   "vegan"
+  ],
+  "contains": [
+   "soy",
+   "gluten"
+  ],
+  "protein": 25,
+  "kcal": 420,
+  "ingredients": [
+   "Firm tofu",
+   "Spinach",
+   "Turmeric",
+   "Wholegrain toast"
+  ],
+  "prep": "Crumble tofu into a pan with spices and spinach; serve on toast."
+ },
+ {
+  "id": "eggs-avocado",
+  "name": "Eggs and avocado toast",
+  "slot": "breakfast",
+  "diets": [
+   "omnivore",
+   "vegetarian"
+  ],
+  "contains": [
+   "egg",
+   "gluten"
+  ],
+  "protein": 22,
+  "kcal": 480,
+  "ingredients": [
+   "Eggs",
+   "Avocado",
+   "Wholegrain toast",
+   "Tomatoes"
+  ],
+  "prep": "Cook eggs your way; serve on toast with avocado and tomatoes."
+ },
+ {
+  "id": "chicken-rice-bowl",
+  "name": "Chicken rice bowl",
+  "slot": "lunch",
+  "diets": [
+   "omnivore"
+  ],
+  "contains": [],
+  "protein": 45,
+  "kcal": 650,
+  "ingredients": [
+   "Chicken breast",
+   "Rice",
+   "Broccoli",
+   "Soy or teriyaki sauce"
+  ],
+  "prep": "Cook rice; pan-fry chicken; steam broccoli; combine."
+ },
+ {
+  "id": "lentil-curry",
+  "name": "Red lentil curry",
+  "slot": "dinner",
+  "diets": [
+   "omnivore",
+   "vegetarian",
+   "vegan"
+  ],
+  "contains": [],
+  "protein": 24,
+  "kcal": 560,
+  "ingredients": [
+   "Red lentils",
+   "Coconut milk",
+   "Tomatoes",
+   "Spinach",
+   "Curry spices",
+   "Rice"
+  ],
+  "prep": "Simmer lentils with spices, tomatoes and coconut milk for 20 minutes; add spinach."
+ },
+ {
+  "id": "salmon-potatoes",
+  "name": "Salmon, potatoes and greens",
+  "slot": "dinner",
+  "diets": [
+   "omnivore",
+   "pescatarian"
+  ],
+  "contains": [
+   "fish"
+  ],
+  "protein": 38,
+  "kcal": 620,
+  "ingredients": [
+   "Salmon fillet",
+   "New potatoes",
+   "Green beans",
+   "Lemon"
+  ],
+  "prep": "Roast salmon and potatoes; steam beans."
+ },
+ {
+  "id": "tuna-wrap",
+  "name": "Tuna and bean wrap",
+  "slot": "lunch",
+  "diets": [
+   "omnivore",
+   "pescatarian"
+  ],
+  "contains": [
+   "fish",
+   "gluten"
+  ],
+  "protein": 35,
+  "kcal": 520,
+  "ingredients": [
+   "Tinned tuna",
+   "Kidney beans",
+   "Lettuce",
+   "Tortilla wrap",
+   "Yoghurt dressing"
+  ],
+  "prep": "Mix tuna and beans, wrap with salad."
+ },
+ {
+  "id": "chickpea-salad",
+  "name": "Chickpea power salad",
+  "slot": "lunch",
+  "diets": [
+   "omnivore",
+   "vegetarian",
+   "vegan"
+  ],
+  "contains": [],
+  "protein": 20,
+  "kcal": 480,
+  "ingredients": [
+   "Chickpeas",
+   "Quinoa",
+   "Cucumber",
+   "Tomato",
+   "Olive oil",
+   "Lemon"
+  ],
+  "prep": "Combine cooked quinoa and chickpeas with chopped veg and dressing."
+ },
+ {
+  "id": "beef-stir-fry",
+  "name": "Beef and vegetable stir-fry",
+  "slot": "dinner",
+  "diets": [
+   "omnivore"
+  ],
+  "contains": [
+   "soy"
+  ],
+  "protein": 40,
+  "kcal": 640,
+  "ingredients": [
+   "Lean beef strips",
+   "Mixed vegetables",
+   "Noodles or rice",
+   "Soy sauce",
+   "Ginger"
+  ],
+  "prep": "Stir-fry beef, add veg and sauce, serve with noodles or rice."
+ },
+ {
+  "id": "tempeh-bowl",
+  "name": "Tempeh noodle bowl",
+  "slot": "dinner",
+  "diets": [
+   "omnivore",
+   "vegetarian",
+   "vegan"
+  ],
+  "contains": [
+   "soy",
+   "gluten"
+  ],
+  "protein": 32,
+  "kcal": 600,
+  "ingredients": [
+   "Tempeh",
+   "Noodles",
+   "Pak choi",
+   "Peanut sauce"
+  ],
+  "prep": "Pan-fry tempeh, toss with noodles, greens and sauce."
+ },
+ {
+  "id": "yoghurt-fruit",
+  "name": "Greek yoghurt and fruit",
+  "slot": "snack",
+  "diets": [
+   "omnivore",
+   "vegetarian"
+  ],
+  "contains": [
+   "dairy"
+  ],
+  "protein": 18,
+  "kcal": 220,
+  "ingredients": [
+   "Greek yoghurt",
+   "Fruit",
+   "Honey"
+  ],
+  "prep": "Top yoghurt with fruit."
+ },
+ {
+  "id": "hummus-veg",
+  "name": "Hummus and vegetables",
+  "slot": "snack",
+  "diets": [
+   "omnivore",
+   "vegetarian",
+   "vegan"
+  ],
+  "contains": [
+   "sesame"
+  ],
+  "protein": 8,
+  "kcal": 200,
+  "ingredients": [
+   "Hummus",
+   "Carrots",
+   "Peppers",
+   "Cucumber"
+  ],
+  "prep": "Slice veg and dip."
+ },
+ {
+  "id": "nuts-fruit",
+  "name": "Handful of nuts and fruit",
+  "slot": "snack",
+  "diets": [
+   "omnivore",
+   "vegetarian",
+   "vegan"
+  ],
+  "contains": [
+   "nuts"
+  ],
+  "protein": 7,
+  "kcal": 250,
+  "ingredients": [
+   "Mixed nuts",
+   "Apple"
+  ],
+  "prep": "Portion a small handful (about 30 g)."
+ },
+ {
+  "id": "egg-fried-rice",
+  "name": "Budget egg fried rice",
+  "slot": "dinner",
+  "diets": [
+   "omnivore",
+   "vegetarian"
+  ],
+  "contains": [
+   "egg",
+   "soy"
+  ],
+  "protein": 22,
+  "kcal": 550,
+  "ingredients": [
+   "Leftover rice",
+   "Eggs",
+   "Frozen peas",
+   "Spring onion",
+   "Soy sauce"
+  ],
+  "prep": "Fry rice with peas, scramble in eggs, season with soy sauce."
+ }
+]
