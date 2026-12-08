@@ -259,7 +259,16 @@ export const isPremium = (s: Pick<DataState, 'entitlement' | 'settings'>) => s.e
 
 /** Switches the data store to a user: clears memory, then loads that user's on-device data. */
 export async function loadUserData(userId: string | null) {
-  setDataUser(userId);
+  // Reset in memory while no user is selected, so the reset is never written over the user's saved data.
+  setDataUser(null);
   useData.setState(initial());
+  setDataUser(userId);
   if (userId) await useData.persist.rehydrate();
+}
+
+/** Permanently removes the current user's on-device data (account deletion). */
+export async function wipeUserData() {
+  await useData.persist.clearStorage();
+  setDataUser(null);
+  useData.setState(initial());
 }

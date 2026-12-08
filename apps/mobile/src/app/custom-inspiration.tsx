@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import React, { useState } from 'react';
-import { Alert, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
+import { notify } from '@/components/confirm';
 import { InspirationSheet } from '@/components/InspirationSheet';
 import { Button, Chip, Field, Header, Screen, SectionTitle, Txt } from '@/components/ui';
 import { HABITS, HAIRSTYLES, PRACTICES, STYLES } from '@/core/content';
@@ -23,7 +24,7 @@ export default function CustomInspiration() {
   const toggle = (list: string[], set: (x: string[]) => void, v: string, max = 2) => set(list.includes(v) ? list.filter((x) => x !== v) : [...list, v].slice(-max));
 
   const save = () => {
-    if (!name.trim()) return Alert.alert('Name your inspiration', 'Give it a name, like "My future self" or "Summer athlete".');
+    if (!name.trim()) return notify('Name your inspiration', 'Give it a name, like "My future self" or "Summer athlete".');
     const c: Character = {
       id: `custom-${uid()}`, name: name.trim().slice(0, 30), series: 'Custom', gender: 'any', tags: ['custom'], tagline: 'Your own inspiration.', accent: ACCENTS[accent], custom: true,
       canon: { physique: '', appearance: '', fashion: '', personality: '', discipline: '', lifestyle: '' },

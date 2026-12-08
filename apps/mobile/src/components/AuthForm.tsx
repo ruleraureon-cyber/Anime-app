@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import React, { useState } from 'react';
-import { Alert, KeyboardAvoidingView, Platform, Pressable, View } from 'react-native';
+import { KeyboardAvoidingView, Platform, Pressable, View } from 'react-native';
+import { notify } from '@/components/confirm';
 import { Button, Card, Field, Header, Screen, Txt } from '@/components/ui';
 import { cloudEnabled } from '@/services/config';
 import { sendPasswordReset, signIn, signUp, validateCredentials } from '@/services/auth';
@@ -40,7 +41,7 @@ export function AuthForm({ mode }: { mode: 'sign-in' | 'sign-up' }) {
         <Button label={up ? 'Create account' : 'Sign in'} onPress={submit} loading={busy} style={{ marginTop: space(2) }} />
         {!up ? (
           <Pressable accessibilityRole="button" style={{ padding: space(4) }} onPress={async () => {
-            try { await sendPasswordReset(email); Alert.alert('Check your email', 'We sent a password reset link if that account exists.'); } catch (e) { Alert.alert('Password reset', (e as Error).message); }
+            try { await sendPasswordReset(email); notify('Check your email', 'We sent a password reset link if that account exists.'); } catch (e) { notify('Password reset', (e as Error).message); }
           }}>
             <Txt center color="primary">Forgot password?</Txt>
           </Pressable>

@@ -223,7 +223,7 @@ export function PlanWizard({ mode }: { mode: 'onboarding' | 'edit' }) {
           <Txt v="small" center color="faint">Skip the rest and use simple defaults</Txt>
         </Pressable>
       ) : null}
-      <View style={{ height: space(8), backgroundColor: t.bg }} />
+      <View style={{ height: space(8) }} />
       <InspirationSheet characterId={picking} onClose={() => setPicking(null)} />
     </Screen>
   );

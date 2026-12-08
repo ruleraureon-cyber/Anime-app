@@ -7,9 +7,8 @@ export const LIMITS = {
 export const limitsFor = (premium: boolean) => (premium ? LIMITS.premium : LIMITS.free);
 
 export const PREMIUM_FEATURES = [
-  { title: 'Advanced personalised plans', detail: 'Deeper plan tuning and regeneration with AI refinements.' },
-  { title: 'Multiple inspirations', detail: 'Combine up to five characters, each for a different area.' },
-  { title: 'Premium AI coach', detail: 'Ten times more AI coaching messages every day.' },
-  { title: 'Advanced analytics', detail: 'Strength trends for every exercise and all-time history.' },
-  { title: 'Expanded Future Self Studio', detail: 'Save up to 50 looks.' },
+  { title: 'Combine inspirations', detail: 'Blend up to five characters, each guiding a different area (Free: one).' },
+  { title: 'More AI coaching', detail: 'Up to 150 AI coach messages a day (Free: 15). The help guide is always unlimited.' },
+  { title: 'Expanded Future Self Studio', detail: 'Save up to 50 looks (Free: 3), plus a monthly allowance of AI illustrations where available.' },
+  { title: 'Support AURA', detail: 'Your core plan, tracking and progress stay free forever.' },
 ];

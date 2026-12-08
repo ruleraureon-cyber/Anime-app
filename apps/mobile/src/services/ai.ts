@@ -41,3 +41,24 @@ export async function requestAccountDeletion(): Promise<void> {
   const res = await fetch(`${config.aiApiUrl}/v1/account`, { method: 'DELETE', headers: { Authorization: `Bearer ${token}` } });
   if (!res.ok) throw new Error('Account deletion failed. Please try again.');
 }
+
+export interface GeneratedImage { url: string; label: string; remainingThisMonth: number }
+
+/**
+ * Optional AI illustration of the user's avatar look (never uses their photos). Only runs when the user taps Generate.
+ * The server enforces monthly quotas and returns 501 when no image provider is configured.
+ */
+export async function requestFutureSelfImage(look: Record<string, string>, deviceId: string): Promise<GeneratedImage> {
+  if (!aiEnabled()) throw new Error('AI illustrations are not available in this build. Your avatar and saved looks work fully without them.');
+  const token = await accessToken();
+  const res = await fetch(`${config.aiApiUrl}/v1/future-self/image`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : { 'X-Device-Id': deviceId }) },
+    body: JSON.stringify({ look }),
+  });
+  if (res.status === 501) throw new Error('AI illustrations are not switched on yet. Your avatar and saved looks work fully without them.');
+  if (res.status === 402) throw new Error('AI illustrations are a Premium feature.');
+  if (res.status === 429) throw new Error("You've used this month's AI illustrations. They reset at the start of next month.");
+  if (!res.ok) throw new Error('Could not create an illustration right now. Please try again later.');
+  return res.json();
+}

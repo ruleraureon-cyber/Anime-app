@@ -23,7 +23,7 @@ export function AuraFab({ bottom = 84 }: { bottom?: number } = {}) {
     return () => loop.stop();
   }, [reduced, pulse]);
   return (
-    <Animated.View style={{ position: 'absolute', right: 18, bottom: insets.bottom + bottom, transform: [{ scale: pulse }], shadowColor: '#8B5CF6', shadowOpacity: 0.6, shadowRadius: 16, shadowOffset: { width: 0, height: 4 }, elevation: 10 }}>
+    <Animated.View style={{ position: 'absolute', right: 18, bottom: insets.bottom + bottom, transform: [{ scale: pulse }], borderRadius: 29, shadowColor: '#8B5CF6', shadowOpacity: 0.6, shadowRadius: 16, shadowOffset: { width: 0, height: 4 }, elevation: 10 }}>
       <Pressable accessibilityRole="button" accessibilityLabel="Open AURA assistant" accessibilityHint="Ask for help or navigate the app" onPress={() => { tap(); router.push({ pathname: '/assistant', params: { from: pathname } }); }}>
         <LinearGradient colors={['#A78BFA', '#6D28D9']} style={{ width: 58, height: 58, borderRadius: 29, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: 'rgba(255,255,255,0.35)' }}>
           <Ionicons name="sparkles" size={26} color="#fff" />

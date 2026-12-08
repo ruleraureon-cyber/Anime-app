@@ -1,7 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { router, useLocalSearchParams } from 'expo-router';
 import React, { useState } from 'react';
-import { Alert, Pressable, View } from 'react-native';
+import { Pressable, View } from 'react-native';
+import { confirmAction } from '@/components/confirm';
 import { HABITS, findCharacter, getExercise, getHairstyle, getMeal, getPractice, getStyle } from '@/core/content';
 import { DAY_NAMES } from '@/core/dates';
 import { Button, Card, Chip, Empty, Header, Screen, SectionTitle, Txt } from '@/components/ui';
@@ -26,7 +27,7 @@ export default function PlanReview() {
   const activate = () => {
     const go = () => { activateDraft(); router.replace('/home'); };
     if (hasPlan && mode === 'edit') {
-      Alert.alert('Replace your current plan?', 'Your history, workouts and achievements are kept. Your daily tasks will follow the new plan from today.', [{ text: 'Cancel', style: 'cancel' }, { text: 'Activate', onPress: go }]);
+      confirmAction('Replace your current plan?', 'Your history, workouts and achievements are kept. Your daily tasks will follow the new plan from today.', 'Activate', go, false);
     } else go();
   };
 
