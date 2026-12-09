@@ -84,34 +84,6 @@
     "similar": ["maki", "levi", "erza"]
   },
   {
-    "id": "toji",
-    "name": "Toji Fushiguro",
-    "series": "Jujutsu Kaisen",
-    "gender": "male",
-    "tags": ["strength", "style"],
-    "tagline": "Raw physical power, relaxed confidence.",
-    "accent": ["#3A2A1E", "#0A0806"],
-    "canon": {
-      "physique": "Extremely muscular and powerful; his abilities rely entirely on physical strength.",
-      "appearance": "Short messy black hair, a scar at the corner of his mouth.",
-      "fashion": "Fitted black top with loose white trousers.",
-      "personality": "Laid-back, confident, unpredictable.",
-      "discipline": "Peak physical condition is central to his character.",
-      "lifestyle": "Lives on his own terms; not a role model for lifestyle choices."
-    },
-    "interpretation": {
-      "physique": "Muscular, powerful build. Progressive strength training with compound lifts and adequate protein.",
-      "appearance": "Effortless messy short hair; simple grooming.",
-      "hairstyle": "Messy short crop.",
-      "fashion": "Fitted dark tee with relaxed light trousers: strong silhouette contrast.",
-      "mindset": "Confidence that comes from competence. Train the body, carry yourself calmly.",
-      "lifestyle": "AURA takes inspiration from his physique and style only."
-    },
-    "realism": { "level": "fictional", "note": "His proportions are stylised beyond typical natural human limits. AURA uses him as inspiration for a muscular, powerful build, not as an exact target." },
-    "hints": { "physiqueFocus": "strength", "hairstyles": ["messy-crop"], "styles": ["contrast-street"], "mindset": ["competence-confidence"], "habits": ["protein-target", "sleep-8h"] },
-    "similar": ["baki", "zoro", "levi"]
-  },
-  {
     "id": "saitama",
     "name": "Saitama",
     "series": "One Punch Man",
@@ -445,34 +417,6 @@
     },
     "realism": { "level": "aspirational", "note": "Significant muscle takes years. AURA treats his physique as long-term direction and builds recovery in." },
     "hints": { "physiqueFocus": "strength", "hairstyles": ["buzz-cut"], "styles": ["earth-layers"], "mindset": ["one-goal"], "habits": ["sleep-8h", "protein-target"] },
-    "similar": ["toji", "levi", "jin-woo"]
-  },
-  {
-    "id": "baki",
-    "name": "Baki Hanma",
-    "series": "Baki the Grappler",
-    "gender": "male",
-    "tags": ["strength", "endurance"],
-    "tagline": "Fighting spirit and extreme training (scaled for real life).",
-    "accent": ["#8B2E16", "#120502"],
-    "canon": {
-      "physique": "Extremely muscular, exaggerated martial-arts physique.",
-      "appearance": "Red-brown hair, intense expression.",
-      "fashion": "Simple tank tops and training gear.",
-      "personality": "Driven to surpass his father, the strongest fighter.",
-      "discipline": "Trains in extreme ways.",
-      "lifestyle": "Lives for fighting."
-    },
-    "interpretation": {
-      "physique": "Combat-sport conditioning: strength, power and conditioning circuits.",
-      "appearance": "Simple, athletic grooming.",
-      "hairstyle": "Short textured crop.",
-      "fashion": "Training-wear and athleisure.",
-      "mindset": "Fighting spirit, applied safely.",
-      "lifestyle": "Structured training with deliberate recovery."
-    },
-    "realism": { "level": "fictional", "note": "Baki's anatomy is deliberately exaggerated and is not achievable for humans. AURA never uses it as a body target. Many of his training methods are unsafe and are not recommended." },
-    "hints": { "physiqueFocus": "strength", "hairstyles": ["textured-crop"], "styles": ["athleisure"], "mindset": ["one-goal"], "habits": ["protein-target", "sleep-8h"] },
-    "similar": ["toji", "zoro", "rock-lee"]
+    "similar": ["levi", "jin-woo"]
   }
 ]

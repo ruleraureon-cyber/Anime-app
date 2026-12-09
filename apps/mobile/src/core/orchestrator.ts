@@ -24,7 +24,7 @@ const SPECIALIST_WORDS: [Specialist, RegExp][] = [
   ['lifestyle', /\b(sleep|routine|habit|morning|night|bedtime|time management|productiv|reading|study|learn)/i],
   ['mindset', /(motivat|confiden|disciplin|mindset|focus|stress|anxious|journal|reflect|goal setting|lazy|procrastinat)/i],
   ['progress', /\b(progress|streak|stats|how am i doing|improv|personal best|record|milestone)/i],
-  ['character', /\b(character|anime|inspiration|like (levi|toji|gojo|mikasa|saitama)|jin[- ]?woo|realistic)/i],
+  ['character', /\b(character|anime|inspiration|like (levi|zoro|gojo|mikasa|saitama)|jin[- ]?woo|realistic)/i],
 ];
 
 export function classify(message: string): Specialist {

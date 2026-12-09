@@ -27,7 +27,7 @@ insert into storage.objects (bucket_id, name) values ('progress-photos', '111111
 select pg_temp.check((select count(*) from public.reflections) = 1, 'owner reads own reflection');
 select pg_temp.check((select count(*) from public.habit_logs) = 1, 'habit_logs view shows own habits');
 select pg_temp.check((public.export_my_data() -> 'reflections' -> 0 ->> 'text') = 'private thought', 'export_my_data returns own data');
-select pg_temp.check((select count(*) from public.characters) = 17, 'published content readable');
+select pg_temp.check((select count(*) from public.characters) = 15, 'published content readable');
 
 do $$ begin
   insert into public.reflections (id, user_id, date, prompt, text) values ('r2', '22222222-2222-2222-2222-222222222222', current_date, 'p', 'x');

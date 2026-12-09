@@ -50,7 +50,7 @@ describe('generatePlan', () => {
   });
 
   it('under-18 plans: no calorie targets, no barbell lifts, no low-rep heavy sets, safety note', () => {
-    const p = generatePlan(a({ age: 15, location: 'gym', experience: 'advanced', heightCm: 170, weightKg: 60, mainGoal: 'build-muscle' }), [{ characterId: 'toji', aspects: ['physique'] }]);
+    const p = generatePlan(a({ age: 15, location: 'gym', experience: 'advanced', heightCm: 170, weightKg: 60, mainGoal: 'build-muscle' }), [{ characterId: 'zoro', aspects: ['physique'] }]);
     expect(p.nutrition.energyKcal).toBeNull();
     expect(p.nutrition.proteinG).toBeNull();
     for (const it of allItems(p)) {
@@ -61,14 +61,13 @@ describe('generatePlan', () => {
     expect(p.lifestyle.sleepHours).toBe(9);
   });
 
-  it('flags fictional physiques in safety notes', () => {
-    const p = generatePlan(a(), [{ characterId: 'baki', aspects: ['physique'] }]);
-    expect(p.safetyNotes.some((n) => n.includes('Baki'))).toBe(true);
+  it('only offers characters whose transformation is realistically possible', () => {
+    for (const c of CHARACTERS) expect(['achievable', 'aspirational']).toContain(c.realism.level);
   });
 
   it('combines multiple characters by aspect', () => {
     const p = generatePlan(a({ priorities: ['physique', 'appearance', 'fashion', 'mindset'] }), [
-      { characterId: 'toji', aspects: ['physique'] },
+      { characterId: 'zoro', aspects: ['physique'] },
       { characterId: 'levi', aspects: ['appearance', 'fashion'] },
       { characterId: 'tanjiro', aspects: ['mindset'] },
     ]);
@@ -76,7 +75,7 @@ describe('generatePlan', () => {
     expect(p.appearance.hairstyleIds).toEqual(['undercut-centre-part']);
     expect(p.fashion.styleIds).toEqual(['clean-tailored']);
     expect(p.mindset.practiceIds).toContain('box-breathing');
-    expect(p.headline).toContain('Toji');
+    expect(p.headline).toContain('Zoro');
   });
 
   it('caps habits at 5 and only uses priority categories for character habits', () => {

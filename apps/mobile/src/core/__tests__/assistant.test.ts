@@ -64,7 +64,7 @@ describe('orchestrator', () => {
   });
   it('blocks unsafe requests before any AI call', async () => {
     const server = jest.fn();
-    const r = await respond('what steroid cycle would make me look like Toji', ctx(), [], server);
+    const r = await respond('what steroid cycle would make me look like Zoro', ctx(), [], server);
     expect(server).not.toHaveBeenCalled();
     expect(r.source).toBe('safety');
   });
