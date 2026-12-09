@@ -10,6 +10,7 @@ import { getOffers, purchase, purchasesAvailable, restore, type Offer } from '@/
 import { useData } from '@/state/data';
 import { usePremium } from '@/state/hooks';
 import { useSession } from '@/state/session';
+import { askForAccount } from '@/components/AuthForm';
 import { space, useTheme } from '@/theme/theme';
 
 /** Re-reads the server-validated entitlement. The client never grants Premium on its own. */
@@ -77,7 +78,13 @@ export default function PremiumScreen() {
         </View>
       ))}
       <View style={{ marginTop: space(6) }}>
-        {!cloud ? (
+        {session?.mode === 'guest' ? (
+          <Card>
+            <Txt v="h3">Start with a free account</Txt>
+            <Txt color="muted" style={{ marginTop: space(1) }}>Premium is linked to your account so it can be verified and restored on a new phone. Creating an account is free, and keeps everything you've done so far.</Txt>
+            <Button label="Create free account" onPress={() => askForAccount('premium')} style={{ marginTop: space(3) }} />
+          </Card>
+        ) : !cloud ? (
           <Card><Txt>Subscriptions need a cloud account so Premium can be verified and restored securely.{'\n'}This build is using device-only accounts.</Txt></Card>
         ) : !purchasesAvailable() ? (
           <Card><Txt>Subscriptions are not set up in this build yet. Nothing can be charged.</Txt></Card>

@@ -7,11 +7,13 @@ import { deleteAccount, signOutUser } from '@/services/account';
 import { shareExport } from '@/services/exportData';
 import { useData } from '@/state/data';
 import { useSession } from '@/state/session';
+import { askForAccount } from '@/components/AuthForm';
 import { space, useTheme } from '@/theme/theme';
 
 export default function PrivacyScreen() {
   const t = useTheme();
   const session = useSession((s) => s.session);
+  const guest = session?.mode === 'guest';
   const consents = useData((s) => s.settings.consents);
   const chatCount = useData((s) => s.chat.length);
   const [busy, setBusy] = useState<string | null>(null);
@@ -28,7 +30,7 @@ export default function PrivacyScreen() {
     'Delete account permanently?',
     session?.mode === 'cloud'
       ? 'This deletes your account, plan, history, photos and AI conversations from our servers and this device. It cannot be undone. Active subscriptions must be cancelled separately in the App Store or Google Play.'
-      : 'This deletes your device account and all AURA data on this device. It cannot be undone.',
+      : guest ? 'This deletes everything you did as a guest on this device. It cannot be undone.' : 'This deletes your device account and all AURA data on this device. It cannot be undone.',
     'Delete everything',
     async () => {
       setBusy('delete');
@@ -38,9 +40,9 @@ export default function PrivacyScreen() {
   return (
     <Screen header={<Header title="Privacy & data" onBack={() => router.back()} />}>
       <Card highlight>
-        <Txt v="small" color="muted">Signed in as</Txt>
-        <Txt v="h3">{session?.email}</Txt>
-        <Txt v="small" color="muted" style={{ marginTop: space(1) }}>{session?.mode === 'cloud' ? 'Cloud account — your data is backed up to your private, access-controlled storage.' : 'Device account — your data is stored only on this device. Deleting the app deletes it.'}</Txt>
+        <Txt v="small" color="muted">{guest ? 'Using AURA as' : 'Signed in as'}</Txt>
+        <Txt v="h3">{guest ? 'Guest' : session?.email}</Txt>
+        <Txt v="small" color="muted" style={{ marginTop: space(1) }}>{guest ? 'No account yet — your data is stored only on this device. Create a free account to keep it.' : session?.mode === 'cloud' ? 'Cloud account — your data is backed up to your private, access-controlled storage.' : 'Device account — your data is stored only on this device. Deleting the app deletes it.'}</Txt>
       </Card>
       <SectionTitle title="Your choices" />
       <Toggle k="aiPersonalisation" title="AI personalisation" body="Send a short summary of your plan and today's tasks with AI coach questions so answers fit you. Off: the coach answers generally." />
@@ -54,8 +56,12 @@ export default function PrivacyScreen() {
       <Txt v="small" color="faint" style={{ marginTop: space(3) }}>AURA gives general wellbeing guidance, not medical, dietetic or mental health advice. We never sell your data. You can ask for a copy, correction or deletion of your data at any time.</Txt>
 
       <SectionTitle title="Account" />
-      <Button label="Sign out" variant="secondary" icon="log-out" onPress={async () => { await signOutUser(); router.replace('/welcome'); }} />
-      <Button label="Delete account" variant="danger" icon="trash" loading={busy === 'delete'} onPress={doDelete} style={{ marginTop: space(2) }} />
+      {guest ? (
+        <Button label="Create free account" icon="shield-checkmark" onPress={() => askForAccount('backup')} />
+      ) : (
+        <Button label="Sign out" variant="secondary" icon="log-out" onPress={async () => { await signOutUser(); router.replace('/welcome'); }} />
+      )}
+      <Button label={guest ? 'Delete my guest data' : 'Delete account'} variant="danger" icon="trash" loading={busy === 'delete'} onPress={doDelete} style={{ marginTop: space(2) }} />
     </Screen>
   );
 }

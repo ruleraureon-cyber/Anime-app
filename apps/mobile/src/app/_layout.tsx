@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { fetchEntitlement } from '@/services/ai';
-import { pullIfEmpty, startAutoSync } from '@/services/sync';
+import { pullIfEmpty, pushNow, startAutoSync } from '@/services/sync';
 import { loadUserData, useData } from '@/state/data';
 import { useSession } from '@/state/session';
 import { useTheme } from '@/theme/theme';
@@ -28,6 +28,8 @@ export default function RootLayout() {
       await loadUserData(session?.userId ?? null);
       if (session?.mode === 'cloud') {
         try { await pullIfEmpty(session.userId); } catch { /* offline: keep local */ }
+        // Data carried over from a guest session is marked dirty: back it up straight away.
+        if (useData.getState().dirty.length) pushNow().catch(() => { /* retried by auto-sync */ });
         try {
           const ent = await fetchEntitlement();
           if (ent) useData.getState().setEntitlement({ premium: ent.premium, source: 'server', expiresAt: ent.expiresAt, checkedAt: new Date().toISOString() });
@@ -45,7 +47,10 @@ export default function RootLayout() {
     if (!hydrated || !dataReady) return;
     const first = segments[0] as string | undefined;
     const inPublic = !first || PUBLIC.has(first);
+    // Guests may open sign-in / sign-up at any time to save their progress.
+    const guestAuth = session?.mode === 'guest' && (first === 'sign-in' || first === 'sign-up');
     if (!session && !inPublic) router.replace('/welcome');
+    else if (guestAuth) return;
     else if (session && !onboarded && first !== 'onboarding' && first !== 'plan-review' && first !== 'character' && first !== 'custom-inspiration') router.replace('/onboarding');
     else if (session && onboarded && (inPublic || first === 'onboarding')) router.replace('/home');
   }, [hydrated, dataReady, session, onboarded, segments]);
@@ -60,6 +65,8 @@ export default function RootLayout() {
         <Stack.Screen name="assistant" options={{ presentation: 'modal', animation: 'slide_from_bottom' }} />
         <Stack.Screen name="premium" options={{ presentation: 'modal', animation: 'slide_from_bottom' }} />
         <Stack.Screen name="workout" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="sign-up" options={{ presentation: session?.mode === 'guest' ? 'modal' : undefined }} />
+        <Stack.Screen name="sign-in" options={{ presentation: session?.mode === 'guest' ? 'modal' : undefined }} />
       </Stack>
     </SafeAreaProvider>
   );

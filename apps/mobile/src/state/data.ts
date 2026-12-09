@@ -57,6 +57,8 @@ export interface DataState {
   settings: Settings;
   entitlement: Entitlement;
   aiUsage: { date: string; count: number };
+  /** When each soft prompt was last dismissed ("Later"). */
+  nudges: { account: string | null; premium: string | null };
   dirty: string[];
 }
 
@@ -97,6 +99,7 @@ export interface DataActions {
   updateSettings: (s: Partial<Settings>) => void;
   setEntitlement: (e: Entitlement) => void;
   countAiMessage: () => void;
+  dismissNudge: (kind: 'account' | 'premium') => void;
   clearDirty: (keys: string[]) => void;
 }
 
@@ -127,6 +130,7 @@ const initial = (): DataState => ({
   },
   entitlement: { premium: false, source: 'none', expiresAt: null, checkedAt: null },
   aiUsage: { date: '', count: 0 },
+  nudges: { account: null, premium: null },
   dirty: [],
 });
 
@@ -242,6 +246,7 @@ export const useData = create<DataState & DataActions>()(
       clearChat: () => set({ chat: [] }),
       updateSettings: (patch) => set((s) => ({ settings: { ...s.settings, ...patch }, dirty: mark(s, 'settings') })),
       setEntitlement: (entitlement) => set({ entitlement }),
+      dismissNudge: (kind) => set((s) => ({ nudges: { ...s.nudges, [kind]: new Date().toISOString() } })),
       countAiMessage: () => set((s) => { const d = today(); return { aiUsage: { date: d, count: s.aiUsage.date === d ? s.aiUsage.count + 1 : 1 } }; }),
       clearDirty: (keys) => set((s) => ({ dirty: s.dirty.filter((k) => !keys.includes(k)) })),
     }),
@@ -264,6 +269,29 @@ export async function loadUserData(userId: string | null) {
   useData.setState(initial());
   setDataUser(userId);
   if (userId) await useData.persist.rehydrate();
+}
+
+/** Storage key for a user's on-device data. */
+const dataKey = (userId: string) => `aura.data:${userId}`;
+
+/**
+ * Carries a guest's on-device data over to the account they just created or signed in to.
+ * Only copies when the account has no data yet on this device, so an existing account is never overwritten.
+ * Returns true when data was carried over.
+ */
+export async function adoptGuestData(guestId: string, userId: string): Promise<boolean> {
+  const guest = await AsyncStorage.getItem(dataKey(guestId));
+  if (!guest) return false;
+  const existing = await AsyncStorage.getItem(dataKey(userId));
+  if (existing) {
+    try { if (JSON.parse(existing)?.state?.onboarded) return false; } catch { /* unreadable: replace */ }
+  }
+  const parsed = JSON.parse(guest);
+  // Everything is new to the account: mark all of it for cloud sync.
+  if (parsed?.state) parsed.state.dirty = ['profile', 'assessment', 'inspirations', 'customCharacters', 'plan', 'taskLogs', 'workouts', 'meals', 'water', 'measurements', 'photos', 'reflections', 'wardrobe', 'savedOutfits', 'looks', 'settings'];
+  await AsyncStorage.setItem(dataKey(userId), JSON.stringify(parsed));
+  await AsyncStorage.removeItem(dataKey(guestId));
+  return true;
 }
 
 /** Permanently removes the current user's on-device data (account deletion). */

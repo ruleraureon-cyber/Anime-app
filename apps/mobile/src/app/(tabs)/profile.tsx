@@ -6,6 +6,7 @@ import { Card, Divider, Field, ListRow, ProgressBar, Screen, SectionTitle, Txt, 
 import { findCharacter } from '@/core/content';
 import { achievementProgress, xpAndLevel } from '@/core/progress';
 import { signOutUser } from '@/services/account';
+import { askForAccount } from '@/components/AuthForm';
 import { cloudEnabled } from '@/services/config';
 import { useData } from '@/state/data';
 import { usePremium, useStats } from '@/state/hooks';
@@ -51,6 +52,17 @@ export default function Profile() {
         </View>
       </Card>
 
+      {session?.mode === 'guest' ? (
+        <Card highlight style={{ marginTop: space(4) }}>
+          <Txt v="h3">You're trying AURA as a guest</Txt>
+          <Txt v="small" color="muted" style={{ marginTop: space(1) }}>Everything you do is saved on this device. Create a free account to keep it safe and unlock progress photos, more coaching and saved looks.</Txt>
+          <Button label="Create free account" icon="shield-checkmark" onPress={() => askForAccount('progress')} style={{ marginTop: space(3) }} />
+          <Pressable accessibilityRole="button" onPress={() => router.push('/sign-in')} style={{ paddingTop: space(3) }}>
+            <Txt v="small" center color="primary">I already have an account · Sign in</Txt>
+          </Pressable>
+        </Card>
+      ) : null}
+
       <SectionTitle title="Achievements" action={`${unlocked.length} unlocked`} onAction={() => router.push('/achievements')} />
       <Card onPress={() => router.push('/achievements')} accessibilityLabel="Open achievements">
         <Txt>{unlocked.length ? unlocked.slice(-3).map((a) => a.achievement.name).join(' · ') : 'Complete your first task to unlock your first achievement.'}</Txt>
@@ -86,7 +98,7 @@ export default function Profile() {
         <Divider />
         <ListRow icon="help-circle" title="Help & questions" subtitle="Ask AURA or browse answers" onPress={() => router.push({ pathname: '/assistant', params: { from: '/profile' } })} />
         <Divider />
-        <ListRow icon="log-out" title="Sign out" onPress={async () => { await signOutUser(); router.replace('/welcome'); }} />
+        {session?.mode === 'guest' ? null : <ListRow icon="log-out" title="Sign out" onPress={async () => { await signOutUser(); router.replace('/welcome'); }} />}
       </Card>
 
       {__DEV__ ? (
@@ -99,7 +111,7 @@ export default function Profile() {
         </Card>
       ) : null}
       <Txt v="tiny" color="faint" center style={{ marginTop: space(6) }}>
-        {session?.email} · {session?.mode === 'cloud' ? 'Cloud account' : cloudEnabled() ? 'Device account' : 'Device account (cloud not configured)'}
+        {session?.mode === 'guest' ? 'Guest · data on this device' : `${session?.email} · ${session?.mode === 'cloud' ? 'Cloud account' : cloudEnabled() ? 'Device account' : 'Device account (cloud not configured)'}`}
       </Txt>
       <Txt v="tiny" color="faint" center style={{ marginTop: 2, marginBottom: space(20) }}>AURA uses original artwork. Characters belong to their respective owners; AURA is not affiliated with them.</Txt>
     </Screen>

@@ -1,3 +1,5 @@
+import { useSession } from './session';
+import { shouldAskForAccount, shouldShowPremium } from '@/core/nudges';
 import { useMemo } from 'react';
 import { findCharacter } from '@/core/content';
 import { logKey, nextWorkout, tasksForDate } from '@/core/dailyTasks';
@@ -22,6 +24,23 @@ export function useStats() {
     const d = today();
     return { stats: computeStats(plan, d, logs, workouts, reflections), week: weekSummary(plan, d, logs), adherence: adherence(plan, d, logs) };
   }, [plan, logs, workouts, reflections]);
+}
+
+/** True while the person is trying AURA without an account. */
+export function useIsGuest() {
+  return useSession((s) => s.session?.mode === 'guest');
+}
+
+/** Which soft prompt (if any) to show: account for guests, Premium later for engaged account holders. */
+export function useNudge(): 'account' | 'premium' | null {
+  const { stats } = useStats();
+  const mode = useSession((s) => s.session?.mode);
+  const premium = usePremium();
+  const activatedAt = useData((s) => s.plan?.activatedAt);
+  const dismissed = useData((s) => s.nudges);
+  if (!mode) return null;
+  const input = { mode, premium, stats, activatedAt, dismissed };
+  return shouldAskForAccount(input) ? 'account' : shouldShowPremium(input) ? 'premium' : null;
 }
 
 export function usePremium() {

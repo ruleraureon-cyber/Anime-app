@@ -1,10 +1,10 @@
 # Acceptance status
 
-How each acceptance test was verified. "E2E" = `apps/mobile/e2e/acceptance.mjs`, run against the web build of the app (same code as iOS/Android) on 2026-12-08, 18/18 passing.
+How each acceptance test was verified. "E2E" = `apps/mobile/e2e/acceptance.mjs`, run against the web build of the app (same code as iOS/Android) on 2026-12-09, 19/19 passing.
 
 | # | Test | Status | Evidence |
 |---|---|---|---|
-| 1 | A new user can register | ✅ | E2E (device account). Cloud sign-up uses Supabase Auth — not yet run against a live project |
+| 1 | A new user can register | ✅ | E2E: starts as a guest, logs a workout, is invited to save progress, creates an account and keeps all data (device account). Cloud sign-up uses Supabase Auth — not yet run against a live project |
 | 2 | A user can complete onboarding | ✅ | E2E; age required, 13+ enforced (`planGenerator.test`) |
 | 3 | Discover and select inspirations | ✅ | E2E (search → character → choose); free/premium limit enforced in `InspirationSheet` |
 | 4 | Generate a personalised plan | ✅ | E2E; plan logic unit-tested (`plan.test.ts`) |

@@ -5,6 +5,7 @@ import React, { useState } from 'react';
 import { Pressable, View, useWindowDimensions } from 'react-native';
 import { Avatar, CharacterArt } from '@/components/art';
 import { Bars } from '@/components/charts';
+import { NudgeCard } from '@/components/NudgeCard';
 import { TaskRow } from '@/components/TaskRow';
 import { TaskSheet } from '@/components/TaskSheet';
 import { Button, Card, Empty, ProgressBar, Screen, SectionTitle, Txt } from '@/components/ui';
@@ -82,6 +83,8 @@ export default function Home() {
       ) : tasks.length ? (
         <Card style={{ marginTop: space(3), alignItems: 'center' }}><Txt v="h3" color="gold">Everything for today is handled ✦</Txt><Txt v="small" color="muted">Great work. See you tomorrow.</Txt></Card>
       ) : null}
+
+      <NudgeCard />
 
       <SectionTitle title="Your week" action="Progress" onAction={() => router.push('/progress')} />
       <Card>

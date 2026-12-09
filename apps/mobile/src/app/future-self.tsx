@@ -5,6 +5,7 @@ import { AVATAR_DEFAULT, Avatar } from '@/components/art';
 import { confirmAction, notify } from '@/components/confirm';
 import { Button, Card, Chip, Field, Header, Screen, SectionTitle, Segmented, Txt } from '@/components/ui';
 import { limitsFor } from '@/core/entitlements';
+import { askForAccount } from '@/components/AuthForm';
 import type { AvatarConfig } from '@/core/types';
 import { requestFutureSelfImage, type GeneratedImage } from '@/services/ai';
 import { aiEnabled } from '@/services/config';
@@ -43,10 +44,12 @@ export default function FutureSelfScreen() {
   const [name, setName] = useState('');
   const [img, setImg] = useState<GeneratedImage | null>(null);
   const [busy, setBusy] = useState(false);
-  const limit = limitsFor(premium).savedLooks;
+  const guest = useSession((s) => s.session?.mode === 'guest');
+  const limit = limitsFor(premium, guest).savedLooks;
   const set = (p: Partial<AvatarConfig>) => setCfg((c) => ({ ...c, ...p }));
 
   const saveLook = () => {
+    if (looks.length >= limit && guest) return askForAccount('looks');
     if (looks.length >= limit) return notify('Saved looks limit', premium ? `You can keep up to ${limit} looks. Delete one to save another.` : `Free accounts can keep ${limit} looks. Delete one, or go Premium for up to 50.`);
     useData.getState().saveLook(name.trim() || `Look ${looks.length + 1}`, cfg);
     setName('');

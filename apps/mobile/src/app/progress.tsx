@@ -9,6 +9,8 @@ import { getExercise } from '@/core/content';
 import { addDays, today } from '@/core/dates';
 import { dayStats, personalBests, strengthHistory } from '@/core/progress';
 import { deleteLocalPhoto, pickProgressPhoto } from '@/services/photos';
+import { askForAccount } from '@/components/AuthForm';
+import { useIsGuest } from '@/state/hooks';
 import { useData } from '@/state/data';
 import { useStats } from '@/state/hooks';
 import { space, useTheme } from '@/theme/theme';
@@ -24,6 +26,7 @@ export default function ProgressScreen() {
   const workouts = useData((s) => s.workouts);
   const measurements = useData((s) => s.measurements);
   const photos = useData((s) => s.photos);
+  const guest = useIsGuest();
   const photoConsent = useData((s) => s.settings.consents.photos);
   const { stats, adherence } = useStats();
   const [range, setRange] = useState<'week' | 'month' | 'all'>('week');
@@ -67,6 +70,12 @@ export default function ProgressScreen() {
         <Card highlight style={{ marginBottom: space(4) }}>
           <Txt v="h3">Workout saved.</Txt>
           <Txt color="muted">{Number(params.pbs) > 0 ? `You beat ${params.pbs} previous best${Number(params.pbs) > 1 ? 's' : ''}.` : 'Consistency is what builds results — nice work showing up.'}</Txt>
+          {guest ? (
+            <>
+              <Txt v="small" color="muted" style={{ marginTop: space(3) }}>You're trying AURA as a guest. A free account keeps this workout and your streak safe.</Txt>
+              <Button label="Save my progress" icon="shield-checkmark" onPress={() => askForAccount('progress')} style={{ marginTop: space(2) }} />
+            </>
+          ) : null}
         </Card>
       ) : null}
       <Segmented value={range} onChange={setRange} options={[{ value: 'week', label: '7 days' }, { value: 'month', label: '30 days' }, { value: 'all', label: '90 days' }]} />
@@ -102,7 +111,13 @@ export default function ProgressScreen() {
       ))}
 
       <SectionTitle title="Progress photos" />
-      {!photoConsent ? (
+      {guest ? (
+        <Card>
+          <Txt v="h3">See your transformation side by side</Txt>
+          <Txt color="muted" style={{ marginTop: space(1) }}>Progress photos come with a free account, so they stay private and tied to you.</Txt>
+          <Button label="Create free account" icon="camera" onPress={() => askForAccount('photos')} style={{ marginTop: space(3) }} />
+        </Card>
+      ) : !photoConsent ? (
         <Card>
           <Txt>Progress photos are optional and stay private. They're stored on this device{' '}and only backed up to your private cloud storage if cloud backup is on.</Txt>
           <Button label="Allow progress photos" variant="secondary" onPress={() => useData.getState().updateSettings({ consents: { ...useData.getState().settings.consents, photos: true, recordedAt: new Date().toISOString() } })} style={{ marginTop: space(3) }} />

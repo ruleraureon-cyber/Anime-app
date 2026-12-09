@@ -6,6 +6,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { confirmAction, notify } from '@/components/confirm';
 import { Chip, Header, Txt } from '@/components/ui';
 import { limitsFor } from '@/core/entitlements';
+import { askForAccount } from '@/components/AuthForm';
+import { aiEnabled } from '@/services/config';
 import { SUGGESTED_QUESTIONS } from '@/core/guide';
 import { respond } from '@/core/orchestrator';
 import { today } from '@/core/dates';
@@ -23,6 +25,9 @@ export default function Assistant() {
   const chat = useData((s) => s.chat);
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
+  const aiUsage = useData((s) => s.aiUsage);
+  const isGuest = useSession((s) => s.session?.mode === 'guest');
+  const guestCapped = isGuest && aiEnabled() && aiUsage.date === today() && aiUsage.count >= limitsFor(false, true).aiMessagesPerDay;
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
 
   const send = async (raw: string) => {
@@ -33,7 +38,7 @@ export default function Assistant() {
     st.addChat({ role: 'user', text: msg });
     setBusy(true);
     try {
-      const limit = limitsFor(isPremium(st)).aiMessagesPerDay;
+      const limit = limitsFor(isPremium(st), useSession.getState().session?.mode === 'guest').aiMessagesPerDay;
       const used = st.aiUsage.date === today() ? st.aiUsage.count : 0;
       const server = used < limit ? aiServerCall(useSession.getState().deviceId) : null;
       const ctx = buildAssistantContext(from ?? 'unknown');
@@ -88,6 +93,11 @@ export default function Assistant() {
         ))}
         {busy ? <ActivityIndicator color={t.primary} style={{ alignSelf: 'flex-start' }} /> : null}
       </ScrollView>
+      {guestCapped ? (
+        <Pressable accessibilityRole="button" onPress={() => askForAccount('coach')} style={{ marginHorizontal: space(4), marginBottom: space(2), padding: space(3), borderRadius: radius.md, borderWidth: 1, borderColor: t.primary, backgroundColor: t.surface }}>
+          <Txt v="small">You've used today's guest AI coaching. <Txt v="small" color="primary">Create a free account for more →</Txt></Txt>
+        </Pressable>
+      ) : null}
       <View style={{ flexDirection: 'row', gap: space(2), padding: space(4), paddingBottom: insets.bottom + space(3), borderTopWidth: 1, borderTopColor: t.border }}>
         <TextInput accessibilityLabel="Message AURA" value={text} onChangeText={setText} placeholder="Ask AURA…" placeholderTextColor={t.textFaint} onSubmitEditing={() => send(text)} returnKeyType="send" maxLength={1000}
           style={{ flex: 1, color: t.text, backgroundColor: t.surface, borderWidth: 1, borderColor: t.border, borderRadius: radius.pill, paddingHorizontal: space(4), paddingVertical: 11, fontSize: 16 }} />

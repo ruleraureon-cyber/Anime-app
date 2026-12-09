@@ -10,7 +10,14 @@ import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { supabase } from './supabase';
 
-export interface Session { userId: string; email: string; mode: 'cloud' | 'device' }
+export interface Session { userId: string; email: string; mode: 'cloud' | 'device' | 'guest' }
+
+/**
+ * Guest session: lets people use AURA straight away with no sign-up. Data stays on this device
+ * and is carried over when they create an account (see adoptGuestData).
+ */
+export const guestSession = (deviceId: string): Session => ({ userId: `guest-${deviceId}`, email: '', mode: 'guest' });
+export const isGuest = (s: Session | null | undefined) => s?.mode === 'guest';
 
 const LOCAL_ACCOUNTS = 'aura.device-accounts';
 

@@ -33,11 +33,9 @@ const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 await p.goto(BASE, { waitUntil: 'networkidle', timeout: 120000 });
 
-await step(1, 'A new user can register', async () => {
+await step('1a', 'A new user can start straight away, without signing up', async () => {
+  await visible('Free · no sign-up needed to start');
   await click('Get Started');
-  await p.getByLabel('Email').fill(email);
-  await p.getByLabel('Password').fill(password);
-  await click('Create account');
   await visible('Build your plan');
 });
 
@@ -81,6 +79,21 @@ await step(6, 'A user can complete and log a workout', async () => {
   await click('Finish workout');
   await visible('Workout saved.');
   await shot('e2e-progress');
+});
+
+await step(1, 'A new user can register — after trying the app — and keeps everything they did', async () => {
+  await p.goto(`${BASE}/home`); await p.waitForTimeout(1500);
+  await visible('Your progress is worth keeping');
+  await shot('e2e-save-progress-nudge');
+  await click('Save my progress');
+  await p.getByLabel('Email').fill(email);
+  await p.getByLabel('Password').fill(password);
+  await click('Create free account');
+  await p.waitForURL('**/home', { timeout: 8000 });
+  await p.waitForTimeout(800);
+  if (await p.getByText('Your progress is worth keeping').count()) throw new Error('nudge still shown after sign-up');
+  await p.goto(`${BASE}/progress`); await p.waitForTimeout(1200);
+  await visible('Workouts logged: 1');
 });
 
 await step(9, 'A user can view their progress', async () => {
@@ -160,8 +173,7 @@ await step(19, 'Users can export or delete their personal data', async () => {
   if (!file.suggestedFilename().endsWith('.json')) throw new Error('export is not JSON');
   await click('Delete account');
   await visible('Get Started');
-  await click('Get Started');
-  await click('Already have an account? Sign in');
+  await click('I already have an account · Sign In');
   await p.getByLabel('Email').fill(email);
   await p.getByLabel('Password').fill(password);
   await p.getByText('Sign in', { exact: true }).last().click();

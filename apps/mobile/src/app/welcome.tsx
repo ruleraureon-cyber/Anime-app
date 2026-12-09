@@ -6,6 +6,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Defs, Path, RadialGradient, Stop } from 'react-native-svg';
 import { Button, Txt } from '@/components/ui';
 import { space } from '@/theme/theme';
+import { guestSession } from '@/services/auth';
+import { useSession } from '@/state/session';
 
 /** Splash & welcome. Background art is original (moon, skyline and a generic silhouette). */
 export default function Welcome() {
@@ -27,7 +29,8 @@ export default function Welcome() {
       <View style={{ flex: 1, justifyContent: 'flex-end', paddingHorizontal: space(7), paddingBottom: insets.bottom + space(8) }}>
         <Txt v="hero" center color="#E9D5FF" style={{ fontSize: 56 }} >AURA</Txt>
         <Txt v="h3" center color="#D6CCF5" style={{ marginTop: space(2), fontWeight: '400' }}>Become Your Own{'\n'}Main Character</Txt>
-        <Button label="Get Started" onPress={() => router.push('/sign-up')} style={{ marginTop: space(10) }} />
+        <Button label="Get Started" onPress={() => { const s = useSession.getState(); s.setSession(guestSession(s.deviceId)); }} style={{ marginTop: space(10) }} accessibilityHint="Start building your plan. No account needed." />
+        <Txt v="small" center color="#A99BD6" style={{ marginTop: space(2) }}>Free · no sign-up needed to start</Txt>
         <Pressable accessibilityRole="button" onPress={() => router.push('/sign-in')} style={{ padding: space(4) }}>
           <Txt center color="#C4B5FD">I already have an account · Sign In</Txt>
         </Pressable>
